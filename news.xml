@@ -4,9 +4,16 @@
   <title>RIPworx news</title>
   <link>https://ripworx.dev/noticias/</link>
   <atom:link href="https://ripworx.dev/news.xml" rel="self" type="application/rss+xml"/>
-  <description>Games for retro computers, made in Asunción, Paraguay.</description>
+  <description>Software for retro computers. Made in Asunción, Paraguay.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 27 Nov 2026 12:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <item>
+    <title>RUSH 64 is here: a Unix-style shell for the Commodore 64.</title>
+    <link>https://ripworx.dev/rush/c64/</link>
+    <guid isPermaLink="false">2026-12-01-ru-rush64ishereaunixstyleshellforthecommodo</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 -0300</pubDate>
+    <description>Commands like ls, cp and less, pipes, aliases and color themes, the rc file manager, the red editor, man pages and a tutorial to get you started. It runs on your disk drives, an SD2IEC or an Ultimate, on disk or on an EasyFlash cartridge, and on Windows and Linux with the emulator included. It&#x27;s a beta: if you try it, let us know how it goes.</description>
+  </item>
   <item>
     <title>Creepin&#x27; Crates comes to the ZX Spectrum Next.</title>
     <link>https://ripworx.dev/creepincrates/next/</link>

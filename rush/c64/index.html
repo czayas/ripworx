@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en" data-idioma="en"
+      data-titulo-en="RUSH 64 · RIPworx"
+      data-titulo-es="RUSH 64 · RIPworx">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RUSH 64 · RIPworx</title>
+<meta name="description" content="RUSH 64, a Unix-style shell for the Commodore 64: commands, pipes, aliases, color themes, the rc file manager, the red editor, man pages and a tutorial. On disk or EasyFlash cartridge, also for Windows and Linux with the emulator included. Free download, beta.">
+<meta property="og:title" content="RUSH 64">
+<meta property="og:description" content="A Unix-style shell for the Commodore 64.">
+<link rel="icon" href="../../img/icono-rw.png">
+<link rel="apple-touch-icon" href="../../img/icono-rw.png">
+<link rel="stylesheet" href="../../estilo.css?v=13">
+<script src="../../idioma.js"></script>
+</head>
+<body class="ru">
+
+<header class="caja-tapa">
+  <a class="volver" href="../">&larr; RUSH</a>
+  <button class="idioma" type="button"><span lang="en">Español</span><span lang="es">English</span></button>
+  <h1 class="titulo-juego">RUSH 64</h1>
+  <p class="subtitulo"><span lang="en">a Unix-style shell for the Commodore 64 · version 0.11.3 (beta)</span><span lang="es">un shell estilo Unix para la Commodore 64 · versión 0.11.3 (beta)</span></p>
+  <div class="pendiente" style="max-width:720px;margin:0 auto">video pendiente (grabado en VICE)</div>
+  <div class="acciones">
+    <a class="boton lleno" href="#descargar"><span lang="en">Download</span><span lang="es">Descargar</span></a>
+    <a class="boton" href="#beta"><span lang="en">Help us test it</span><span lang="es">Ayúdanos a probarlo</span></a>
+  </div>
+  <a href="../../"><img class="marca" src="../../img/ripworx-blanco.png" alt="RIPWORX" width="586" height="133"></a>
+</header>
+
+<main>
+
+<section class="recuadro">
+  <h2><span lang="en">YOUR COMMODORE, THE UNIX WAY</span><span lang="es">TU COMMODORE, AL ESTILO UNIX</span></h2>
+  <p lang="en">RUSH 64 turns the Commodore 64 into a command environment in the style of Unix. It
+  works on top of the DOS of your drives, without replacing it: your disks stay as they are. Drives
+  are paths (<code>/8</code>, <code>/9</code>...), and where the drive allows it, so are folders and
+  partitions. If you have never used Unix, start with <code>tutor</code>: it opens by itself the first
+  time and teaches you the basics, step by step, in English or in Spanish.</p>
+  <p lang="es">RUSH 64 convierte a la Commodore 64 en un entorno de comandos al estilo de Unix.
+  Trabaja encima del DOS de tus unidades, sin reemplazarlo: tus discos quedan como están. Las
+  unidades son rutas (<code>/8</code>, <code>/9</code>...), y donde la unidad lo permite, también las
+  carpetas y las particiones. Si nunca usaste Unix, empieza con <code>tutor</code>: se abre solo la
+  primera vez y te enseña lo básico, paso a paso, en español o en inglés.</p>
+</section>
+
+<section class="recuadro">
+  <h2><span lang="en">WHAT'S INSIDE</span><span lang="es">QUÉ TRAE</span></h2>
+  <ul lang="en">
+    <li><b>Commands</b>: <code>ls</code>, <code>cd</code>, <code>cp</code>, <code>mv</code>, <code>rm</code>, <code>mkdir</code>, <code>cat</code>, <code>more</code>, <code>less</code>, <code>echo</code>, <code>df</code>, <code>lsblk</code>, <code>free</code>, <code>uptime</code>, <code>uname</code>...</li>
+    <li><b>The shell</b>: pipes (<code>|</code>), redirection (<code>&gt;</code>, <code>&gt;&gt;</code>, <code>&lt;</code>, <code>/dev/null</code>), aliases, variables, <code>PATH</code>, your own prompt with <code>PS1</code>, history and completion, and a <code>.rushrc</code> that runs at startup</li>
+    <li><b>rc</b>, a file manager in the style of Midnight Commander: two panels, copy and move whole folders, a viewer with hex mode, menus and color themes</li>
+    <li><b>Four editors</b>: red (like the DOS EDIT, with menus), atto (like nano), rvi (like vi) and rove (like emacs)</li>
+    <li><b>Help</b>: <code>help</code> and <code>man</code> pages for every command, <code>tutor</code> for beginners, and the User's Guide in PDF</li>
+    <li><b>Ten color themes</b> and your own, in English or in Spanish (<code>LANG</code>), and <code>rushfetch</code> to show it off</li>
+  </ul>
+  <ul lang="es">
+    <li><b>Comandos</b>: <code>ls</code>, <code>cd</code>, <code>cp</code>, <code>mv</code>, <code>rm</code>, <code>mkdir</code>, <code>cat</code>, <code>more</code>, <code>less</code>, <code>echo</code>, <code>df</code>, <code>lsblk</code>, <code>free</code>, <code>uptime</code>, <code>uname</code>...</li>
+    <li><b>El shell</b>: tuberías (<code>|</code>), redirección (<code>&gt;</code>, <code>&gt;&gt;</code>, <code>&lt;</code>, <code>/dev/null</code>), alias, variables, <code>PATH</code>, tu propio prompt con <code>PS1</code>, historial y autocompletar, y un <code>.rushrc</code> que se ejecuta al arrancar</li>
+    <li><b>rc</b>, un administrador de archivos al estilo de Midnight Commander: dos paneles, copiar y mover carpetas enteras, un visor con modo hexadecimal, menús y temas de colores</li>
+    <li><b>Cuatro editores</b>: red (como el EDIT del DOS, con menús), atto (como nano), rvi (como vi) y rove (como emacs)</li>
+    <li><b>Ayuda</b>: <code>help</code> y páginas de <code>man</code> para cada comando, <code>tutor</code> para empezar, y la Guía del usuario en PDF</li>
+    <li><b>Diez temas de colores</b> y los tuyos propios, en español o en inglés (<code>LANG</code>), y <code>rushfetch</code> para lucirlo</li>
+  </ul>
+  <div class="galeria">
+    <figure><div class="pendiente">captura pendiente</div><figcaption><span lang="en">The prompt and <code>ls -l</code></span><span lang="es">El prompt y <code>ls -l</code></span></figcaption></figure>
+    <figure><div class="pendiente">captura pendiente</div><figcaption><span lang="en">Pipes</span><span lang="es">Tuberías</span></figcaption></figure>
+    <figure><div class="pendiente">captura pendiente</div><figcaption><span lang="en">rc, the file manager</span><span lang="es">rc, el administrador de archivos</span></figcaption></figure>
+    <figure><div class="pendiente">captura pendiente</div><figcaption><span lang="en">red, the editor</span><span lang="es">red, el editor</span></figcaption></figure>
+    <figure><div class="pendiente">captura pendiente</div><figcaption><span lang="en"><code>man</code> and <code>less</code></span><span lang="es"><code>man</code> y <code>less</code></span></figcaption></figure>
+    <figure><div class="pendiente">captura pendiente</div><figcaption><span lang="en">Color themes</span><span lang="es">Temas de colores</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="recuadro" id="cual">
+  <h2><span lang="en">WHICH ONE DO I USE?</span><span lang="es">¿CUÁL USO?</span></h2>
+  <p lang="en">The disk drive is what matters; the cartridge is there to make it faster. All of them
+  come in the same zip.</p>
+  <p lang="es">Lo esencial es la disquetera; el cartucho es para ir más rápido. Todos vienen en el
+  mismo zip.</p>
+  <table class="paquetes">
+    <thead><tr>
+      <th><span lang="en">Your setup</span><span lang="es">Tu equipo</span></th>
+      <th><span lang="en">Image</span><span lang="es">Imagen</span></th>
+      <th><span lang="en">What you get</span><span lang="es">Qué trae</span></th>
+    </tr></thead>
+    <tbody>
+      <tr><td><b lang="en">One 1541</b><b lang="es">Una 1541</b></td>
+        <td><span class="rotulo"><span lang="en">Image:</span><span lang="es">Imagen:</span></span><code>rush64.d64</code> <small>(8)</small></td>
+        <td><span class="rotulo"><span lang="en">What you get:</span><span lang="es">Qué trae:</span></span><span lang="en">RUSH, the file commands, rc, red, less and the help. Enough to work.</span>
+            <span lang="es">RUSH, los comandos de archivos, rc, red, less y la ayuda. Lo necesario para trabajar.</span></td></tr>
+      <tr><td><b lang="en">Two 1541s</b><b lang="es">Dos 1541</b></td>
+        <td><span class="rotulo"><span lang="en">Image:</span><span lang="es">Imagen:</span></span><code>rush64.d64</code> <small>(8)</small> + <code>rush64-extra.d64</code> <small>(9)</small></td>
+        <td><span class="rotulo"><span lang="en">What you get:</span><span lang="es">Qué trae:</span></span><span lang="en">Everything: the second disk adds the manual pages and the other editors, and RUSH finds it by itself.</span>
+            <span lang="es">Todo: el segundo disco suma las páginas del manual y los otros editores, y RUSH lo encuentra solo.</span></td></tr>
+      <tr><td><b lang="en">1571</b><b lang="es">1571</b></td>
+        <td><span class="rotulo"><span lang="en">Image:</span><span lang="es">Imagen:</span></span><code>rush64.d71</code> <small>(8)</small></td>
+        <td><span class="rotulo"><span lang="en">What you get:</span><span lang="es">Qué trae:</span></span><span lang="en">Everything but the manual pages, double-sided. With a second drive, add <code>rush64-extra.d64</code>.</span>
+            <span lang="es">Todo menos las páginas del manual, en doble faz. Con una segunda unidad, suma <code>rush64-extra.d64</code>.</span></td></tr>
+      <tr><td><b lang="en">1581</b><b lang="es">1581</b></td>
+        <td><span class="rotulo"><span lang="en">Image:</span><span lang="es">Imagen:</span></span><code>rush64.d81</code> <small>(8)</small></td>
+        <td><span class="rotulo"><span lang="en">What you get:</span><span lang="es">Qué trae:</span></span><span lang="en">Everything, manual included, in a Unix-style tree of partitions: <code>/bin</code>, <code>/etc</code>, <code>/home</code>.</span>
+            <span lang="es">Todo, con el manual, en un árbol de particiones al estilo de Unix: <code>/bin</code>, <code>/etc</code>, <code>/home</code>.</span></td></tr>
+      <tr><td><b lang="en">SD2IEC, Ultimate or VICE</b><b lang="es">SD2IEC, Ultimate o VICE</b></td>
+        <td><span class="rotulo"><span lang="en">Image:</span><span lang="es">Imagen:</span></span><code>rush64/</code> <small><span lang="en">(folder)</span><span lang="es">(carpeta)</span></small></td>
+        <td><span class="rotulo"><span lang="en">What you get:</span><span lang="es">Qué trae:</span></span><span lang="en">Everything, in real folders: <code>/bin</code>, <code>/etc</code>, <code>/home</code>, <code>/usr/man</code> and <code>/tmp</code> for the pipes.</span>
+            <span lang="es">Todo, en carpetas de verdad: <code>/bin</code>, <code>/etc</code>, <code>/home</code>, <code>/usr/man</code> y <code>/tmp</code> para las tuberías.</span></td></tr>
+      <tr><td><b lang="en">EasyFlash cartridge</b><b lang="es">Cartucho EasyFlash</b></td>
+        <td><span class="rotulo"><span lang="en">Image:</span><span lang="es">Imagen:</span></span><code>rush64.crt</code></td>
+        <td><span class="rotulo"><span lang="en">What you get:</span><span lang="es">Qué trae:</span></span><span lang="en">RUSH starts when you turn the machine on, and the most used commands load instantly. It goes with any of the above for the rest.</span>
+            <span lang="es">RUSH arranca al encender la máquina y los comandos más usados cargan al instante. Va con cualquiera de los anteriores para lo demás.</span></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="recuadro" id="descargar">
+  <h2><span lang="en">DOWNLOAD</span><span lang="es">DESCARGA</span></h2>
+  <div class="pestanas" role="tablist">
+    <button role="tab" id="p-win" aria-controls="d-win">Windows<small class="tuyo"><span lang="en">Your computer</span><span lang="es">Tu equipo</span></small></button>
+    <button role="tab" id="p-lin" aria-controls="d-lin">Linux<small class="tuyo"><span lang="en">Your computer</span><span lang="es">Tu equipo</span></small></button>
+    <button role="tab" id="p-c64" aria-controls="d-c64">Commodore 64<small class="tuyo"><span lang="en">Your computer</span><span lang="es">Tu equipo</span></small></button>
+  </div>
+
+  <div class="panel" role="tabpanel" id="d-win" aria-labelledby="p-win">
+    <h3 class="sin-js">Windows</h3>
+    <div class="descarga">
+    <div class="zip">
+      <a class="boton" href="../../descargas/RUSH-C64-Windows-0.11.3-x64-portable.exe" download><span lang="en">Download the portable</span><span lang="es">Descargar el portátil</span></a>
+      <p><span lang="en">Version 0.11.3 for Windows 10 and 11 (64-bit), a single file, nothing to install</span><span lang="es">Versión 0.11.3 para Windows 10 y 11 (64 bits), un solo archivo, sin instalar nada</span></p>
+    </div>
+    <div>
+      <h3 lang="en">What's inside</h3><h3 lang="es">Qué trae</h3>
+      <ul lang="en"><li>RUSH 64 with a Commodore 64 emulator (VICE) all set up: cartridge, folder and a large REU</li>
+        <li>It starts by itself, in a window, and opens <code>tutor</code> the first time</li></ul>
+      <ul lang="es"><li>RUSH 64 con un emulador de Commodore 64 (VICE) ya preparado: cartucho, carpeta y una REU grande</li>
+        <li>Arranca solo, en una ventana, y abre <code>tutor</code> la primera vez</li></ul>
+    </div>
+    <div>
+      <h3 lang="en">Before you start</h3><h3 lang="es">Antes de empezar</h3>
+      <p class="aviso" lang="en">Windows may say the program comes from an "unknown publisher". Click
+      <b>More info</b> and then <b>Run anyway</b>.</p>
+      <p class="aviso" lang="es">Windows puede avisar que el programa es de un "editor desconocido". Haz clic en
+      <b>Más información</b> y después en <b>Ejecutar de todos modos</b>.</p>
+    </div>
+    </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="d-lin" aria-labelledby="p-lin">
+    <h3 class="sin-js">Linux</h3>
+    <div class="descarga">
+    <div class="zip">
+      <a class="boton" href="../../descargas/RUSH-C64-Linux-0.11.3-x86_64.AppImage" download><span lang="en">Download the AppImage</span><span lang="es">Descargar el AppImage</span></a>
+      <p><span lang="en">Version 0.11.3 for 64-bit Linux (Ubuntu 24.04, Fedora 39, Debian 13 or newer)</span><span lang="es">Versión 0.11.3 para Linux de 64 bits (Ubuntu 24.04, Fedora 39, Debian 13 o más nuevos)</span></p>
+    </div>
+    <div>
+      <h3 lang="en">What's inside</h3><h3 lang="es">Qué trae</h3>
+      <ul lang="en"><li>RUSH 64 with a Commodore 64 emulator (VICE) all set up, in a single file</li>
+        <li>It opens <code>tutor</code> the first time</li></ul>
+      <ul lang="es"><li>RUSH 64 con un emulador de Commodore 64 (VICE) ya preparado, en un solo archivo</li>
+        <li>Abre <code>tutor</code> la primera vez</li></ul>
+    </div>
+    <div>
+      <h3 lang="en">How to start it</h3><h3 lang="es">Cómo abrirlo</h3>
+      <p lang="en">Make it executable (right click, <b>Properties</b>, <b>Permissions</b>) and open it
+      with a double click.</p>
+      <p lang="es">Hazlo ejecutable (botón derecho, <b>Propiedades</b>, <b>Permisos</b>) y ábrelo con
+      doble clic.</p>
+    </div>
+    </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="d-c64" aria-labelledby="p-c64">
+    <h3 class="sin-js">Commodore 64</h3>
+    <div class="descarga">
+    <div class="zip">
+      <a class="boton" href="../../descargas/RUSH-C64-0.11.3.zip" download><span lang="en">Download the ZIP</span><span lang="es">Descargar el ZIP</span></a>
+      <p><span lang="en">Version 0.11.3 for PAL, NTSC and Drean</span><span lang="es">Versión 0.11.3 para PAL, NTSC y Drean</span></p>
+    </div>
+    <div>
+      <h3 lang="en">What's inside</h3><h3 lang="es">Qué trae</h3>
+      <ul lang="en"><li>Disk images <code>.d64</code>, <code>.d71</code> and <code>.d81</code>, the <code>rush64</code> folder and the EasyFlash cartridge <code>.crt</code> (see <a href="#cual">which one</a>)</li>
+        <li>The User's Guide in English and in Spanish (PDF), a README and the license</li></ul>
+      <ul lang="es"><li>Imágenes de disco <code>.d64</code>, <code>.d71</code> y <code>.d81</code>, la carpeta <code>rush64</code> y el cartucho EasyFlash <code>.crt</code> (mira <a href="#cual">cuál usar</a>)</li>
+        <li>La Guía del usuario en español y en inglés (PDF), un README y la licencia</li></ul>
+    </div>
+    <div>
+      <h3 lang="en">How to load it</h3><h3 lang="es">Cómo cargarlo</h3>
+      <p lang="en">From disk: <code>LOAD "RUSH64",8,1</code> and <code>RUN</code>. With the cartridge,
+      just turn the machine on.</p>
+      <p lang="es">Desde el disco: <code>LOAD "RUSH64",8,1</code> y <code>RUN</code>. Con el cartucho,
+      solo enciende la máquina.</p>
+      <h3 lang="en">Share it</h3><h3 lang="es">Compártelo</h3>
+      <p lang="en">You may copy and share the zip and everything in it, free of charge and for
+      non-commercial purposes, as is and crediting its authors:
+      <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> license.</p>
+      <p lang="es">Puedes copiar y compartir el zip y todo lo que trae, gratis y sin fines
+      comerciales, tal cual y diciendo quiénes son sus autores: licencia
+      <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es">CC BY-NC-ND 4.0</a>.</p>
+    </div>
+    </div>
+  </div>
+
+  <p class="manual" lang="en">User's Guide: <a href="../../descargas/rush64-user-guide-en-0.11.3.pdf">English</a> · <a href="../../descargas/rush64-user-guide-es-0.11.3.pdf">Spanish</a> (PDF)</p>
+  <p class="manual" lang="es">Guía del usuario: <a href="../../descargas/rush64-user-guide-es-0.11.3.pdf">español</a> · <a href="../../descargas/rush64-user-guide-en-0.11.3.pdf">inglés</a> (PDF)</p>
+  <p class="sumas"><span lang="en">Checksums: <a href="../../descargas/RUSH-C64-0.11.3-SHA256SUMS.txt">SHA256SUMS</a> · The Windows and Linux packages include the VICE emulator (GPL 2.0): <a href="../../descargas/RUSH-C64-0.11.3-sources.txt">licenses and source code</a></span><span lang="es">Sumas de verificación: <a href="../../descargas/RUSH-C64-0.11.3-SHA256SUMS.txt">SHA256SUMS</a> · Los paquetes de Windows y Linux traen el emulador VICE (GPL 2.0): <a href="../../descargas/RUSH-C64-0.11.3-sources.txt">licencias y código fuente</a></span></p>
+</section>
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  var ua = navigator.userAgent, so = /Windows/.test(ua) ? 'win' : (/Linux/.test(ua) && !/Android/.test(ua)) ? 'lin' : 'c64';
+  var botones = document.querySelectorAll('.pestanas [role=tab]');
+  var elegida = so;
+  try { var g = localStorage.getItem('pestana-descarga-rush64'); if (g && document.getElementById('p-' + g)) elegida = g; } catch (e) {}
+  function mostrar(cual) {
+    botones.forEach(function (b) {
+      var si = b.id === 'p-' + cual; b.setAttribute('aria-selected', si); b.tabIndex = si ? 0 : -1;
+      document.getElementById(b.getAttribute('aria-controls')).hidden = !si;
+    });
+  }
+  botones.forEach(function (b, k) {
+    if (b.id === 'p-' + so) b.classList.add('es-tuyo');
+    b.addEventListener('click', function () { var c = b.id.slice(2); mostrar(c); try { localStorage.setItem('pestana-descarga-rush64', c); } catch (e) {} });
+    b.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return;
+      var n = botones[(k + d + botones.length) % botones.length]; n.focus(); n.click();
+    });
+  });
+  mostrar(elegida);
+})();
+</script>
+<section class="recuadro" id="beta">
+  <h2><span lang="en">IT'S A BETA: HELP US TEST IT</span><span lang="es">ES UNA BETA: AYÚDANOS A PROBARLO</span></h2>
+  <p lang="en">RUSH 64 works, but it is still growing: the Unix tools (<code>grep</code>,
+  <code>find</code>, <code>sort</code>...), scripts and more are on the way. If you try it, on a real
+  machine or in an emulator, tell us how it goes on the
+  <a href="https://discord.gg/C29FM4vkzX">RIPworx Discord</a>: what works, what fails, and on which
+  drive.</p>
+  <p lang="es">RUSH 64 funciona, pero sigue creciendo: vienen las herramientas de Unix
+  (<code>grep</code>, <code>find</code>, <code>sort</code>...), los scripts y más. Si lo pruebas, en
+  la máquina real o en un emulador, cuéntanos cómo te va en el
+  <a href="https://discord.gg/C29FM4vkzX">Discord de RIPworx</a>: qué anda, qué falla y en qué
+  unidad.</p>
+</section>
+</main>
+
+<footer>
+  <a href="../../"><img src="../../img/ripworx-blanco.png" alt="RIPWORX" width="586" height="133"></a>
+  <p lang="en">By Carlos Zayas.</p>
+  <p lang="es">De Carlos Zayas.</p>
+  <p lang="en">Made in Asunción, Paraguay, in 2026.</p>
+  <p lang="es">Hecho en Asunción, Paraguay, en 2026.</p>
+  <p lang="en">Visit <a href="https://www.youtube.com/@retroinfopy">Retro Informática Paraguay</a> on YouTube.</p>
+  <p lang="es">Visita <a href="https://www.youtube.com/@retroinfopy">Retro Informática Paraguay</a> en YouTube.</p>
+  <p lang="en">© 2026 RIPworx. RUSH 64: CC BY-NC-ND 4.0. Commodore 64 and Commodore are trademarks of their respective owners. Unix is a registered trademark of The Open Group.</p>
+  <p lang="es">© 2026 RIPworx. RUSH 64: CC BY-NC-ND 4.0. Commodore 64 y Commodore son marcas registradas de sus respectivos dueños. Unix es una marca registrada de The Open Group.</p>
+</footer>
+
+</body>
+</html>

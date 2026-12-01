@@ -271,3 +271,17 @@ body.cc .caja-tapa .subtitulo { margin-top: 18px; }
 .noticia.cc { --color-producto: #6e4220; }
 /* un título que no se ve (la ilustración ya lo trae) pero que leen los lectores de pantalla y los buscadores */
 .oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* RUSH: el negro de la terminal y el ámbar de los monitores de fósforo */
+body.ru { --caja: #101010; --violeta: #8a5a00; }
+body.ru .boton.lleno { background: #ffb000; color: #1a1200; }
+body.ru .boton.lleno:hover { background: #ffc340; }
+body.ru .zip { background: #fbf4e6; }
+body.ru .titulo-juego { color: #ffb000; }
+.juego.ru { --caja: #101010; border-color: #c88a00; }
+.juego.ru .juego-titulo { color: #ffb000; }
+.noticia.ru { --color-producto: #8a5a00; }
+/* lugar de una captura que todavía falta (solo en la vista previa) */
+.pendiente { background: #222; color: #ffb000; border-radius: 6px; display: grid; place-items: center;
+  font-family: monospace; font-size: .9rem; min-height: 80px; aspect-ratio: 16 / 10; }
+body.ru .caja-tapa .boton:not(.lleno) { color: #ffb000; border-color: #ffb000; }

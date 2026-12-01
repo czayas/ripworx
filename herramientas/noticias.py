@@ -17,7 +17,7 @@ SITIO = 'https://ripworx.dev/'
 EN_INICIO = 5
 PRODUCTOS = {'pr': ('Pothole Rush', 'potholerush/'), 'jj': ('Jumping Jim', 'jumpingjim/'),
              'cc': ("Creepin' Crates", 'creepincrates/'),
-             'rw': ('RIPworx', '')}
+             'ru': ('RUSH', 'rush/'), 'rw': ('RIPworx', '')}
 MESES_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 DIAS_RFC = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
 
@@ -78,7 +78,7 @@ def pagina_archivo(noticias):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>News · RIPworx</title>
-<meta name="description" content="News about RIPworx games for retro computers: new versions, machines and downloads.">
+<meta name="description" content="News about RIPworx software for retro computers: new versions, machines and downloads.">
 <link rel="icon" href="../img/icono-rw.png">
 <link rel="apple-touch-icon" href="../img/icono-rw.png">
 <link rel="alternate" type="application/rss+xml" title="RIPworx news (English)" href="../news.xml">
@@ -121,8 +121,8 @@ def rss(noticias, idioma):
     def rfc(d):
         return f'{DIAS_RFC[d.weekday()]}, {d.day:02d} {MESES_EN[d.month - 1]} {d.year} 12:00:00 -0300'
     titulo = 'Novedades de RIPworx' if idioma == 'es' else 'RIPworx news'
-    desc = ('Juegos para computadoras retro, hechos en Asunción, Paraguay.' if idioma == 'es'
-            else 'Games for retro computers, made in Asunción, Paraguay.')
+    desc = ('Software para computadoras retro. Hecho en Asunción, Paraguay.' if idioma == 'es'
+            else 'Software for retro computers. Made in Asunción, Paraguay.')
     pagina = 'noticias/'
     items = []
     for n in noticias:
