@@ -19,9 +19,13 @@
 <header class="caja-tapa">
   <a class="volver" href="../">&larr; RUSH</a>
   <button class="idioma" type="button"><span lang="en">Español</span><span lang="es">English</span></button>
-  <h1 class="titulo-juego">RUSH 64</h1>
+  <h1 class="oculto">RUSH 64</h1>
+  <img class="logo-rush" src="../img/rush-logo.webp" width="1200" height="300" alt="RUSH">
   <p class="subtitulo"><span lang="en">a Unix-style shell for the Commodore 64 · version 0.11.3 (beta)</span><span lang="es">un shell estilo Unix para la Commodore 64 · versión 0.11.3 (beta)</span></p>
-  <div class="pendiente" style="max-width:720px;margin:0 auto">video pendiente (grabado en VICE)</div>
+  <video class="tapa-video" autoplay muted loop playsinline poster="img/tapa-poster.png" width="768" height="544">
+    <source src="img/tapa.webm" type="video/webm">
+    <source src="img/tapa.mp4" type="video/mp4">
+  </video>
   <div class="acciones">
     <a class="boton lleno" href="#descargar"><span lang="en">Download</span><span lang="es">Descargar</span></a>
     <a class="boton borde" href="#beta"><span lang="en">Help us test it</span><span lang="es">Ayúdanos a probarlo</span></a>
@@ -64,12 +68,12 @@
     <li><b>Diez temas de colores</b> y los tuyos propios, en español o en inglés (<code>LANG</code>), y <code>rushfetch</code> para lucirlo</li>
   </ul>
   <div class="galeria">
-    <figure><div class="pendiente">captura pendiente</div><figcaption><span lang="en">The prompt and <code>ls -l</code></span><span lang="es">El prompt y <code>ls -l</code></span></figcaption></figure>
-    <figure><div class="pendiente">captura pendiente</div><figcaption><span lang="en">Pipes</span><span lang="es">Tuberías</span></figcaption></figure>
-    <figure><div class="pendiente">captura pendiente</div><figcaption><span lang="en">rc, the file manager</span><span lang="es">rc, el administrador de archivos</span></figcaption></figure>
-    <figure><div class="pendiente">captura pendiente</div><figcaption><span lang="en">red, the editor</span><span lang="es">red, el editor</span></figcaption></figure>
-    <figure><div class="pendiente">captura pendiente</div><figcaption><span lang="en"><code>man</code> and <code>less</code></span><span lang="es"><code>man</code> y <code>less</code></span></figcaption></figure>
-    <figure><div class="pendiente">captura pendiente</div><figcaption><span lang="en">Color themes</span><span lang="es">Temas de colores</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-prompt.png" width="768" height="544" loading="lazy" alt="The RUSH prompt with ls -l"><img class="pantalla" lang="es" src="img/es-prompt.png" width="768" height="544" loading="lazy" alt="El prompt de RUSH con ls -l"><figcaption><span lang="en">The prompt and <code>ls -l</code></span><span lang="es">El prompt y <code>ls -l</code></span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-tuberias.png" width="768" height="544" loading="lazy" alt="Redirection and a pipe"><img class="pantalla" lang="es" src="img/es-tuberias.png" width="768" height="544" loading="lazy" alt="Redirección y una tubería"><figcaption><span lang="en">Pipes</span><span lang="es">Tuberías</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-rc.png" width="768" height="544" loading="lazy" alt="rc with its two panels"><img class="pantalla" lang="es" src="img/es-rc.png" width="768" height="544" loading="lazy" alt="rc con sus dos paneles"><figcaption><span lang="en">rc, the file manager</span><span lang="es">rc, el administrador de archivos</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-red.png" width="768" height="544" loading="lazy" alt="The red editor with the readme"><img class="pantalla" lang="es" src="img/es-red.png" width="768" height="544" loading="lazy" alt="El editor red con el readme"><figcaption><span lang="en">red, the editor</span><span lang="es">red, el editor</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-man.png" width="768" height="544" loading="lazy" alt="The manual page of ls"><img class="pantalla" lang="es" src="img/es-man.png" width="768" height="544" loading="lazy" alt="La página del manual de ls"><figcaption><span lang="en"><code>man</code> and <code>less</code></span><span lang="es"><code>man</code> y <code>less</code></span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-temas.png" width="768" height="544" loading="lazy" alt="The amber theme and rushfetch"><img class="pantalla" lang="es" src="img/es-temas.png" width="768" height="544" loading="lazy" alt="El tema ámbar y rushfetch"><figcaption><span lang="en">Color themes</span><span lang="es">Temas de colores</span></figcaption></figure>
   </div>
 </section>
 
@@ -131,9 +135,9 @@
     </div>
     <div>
       <h3 lang="en">What's inside</h3><h3 lang="es">Qué trae</h3>
-      <ul lang="en"><li>RUSH 64 with a Commodore 64 emulator (VICE) all set up: cartridge, folder and a large REU</li>
+      <ul lang="en"><li>RUSH 64 with a Commodore 64 emulator (VICE) all set up: the cartridge, with a folder as drive 8</li>
         <li>It starts by itself, in a window, and opens <code>tutor</code> the first time</li></ul>
-      <ul lang="es"><li>RUSH 64 con un emulador de Commodore 64 (VICE) ya preparado: cartucho, carpeta y una REU grande</li>
+      <ul lang="es"><li>RUSH 64 con un emulador de Commodore 64 (VICE) ya preparado: el cartucho, con una carpeta como unidad 8</li>
         <li>Arranca solo, en una ventana, y abre <code>tutor</code> la primera vez</li></ul>
     </div>
     <div>
@@ -163,9 +167,13 @@
     <div>
       <h3 lang="en">How to start it</h3><h3 lang="es">Cómo abrirlo</h3>
       <p lang="en">Make it executable (right click, <b>Properties</b>, <b>Permissions</b>) and open it
-      with a double click.</p>
+      with a double click. Your files are in the <code>RUSH64</code> folder of your home folder: that
+      is drive 8 for RUSH. A new version updates everything there but <code>home</code>, which is
+      yours.</p>
       <p lang="es">Hazlo ejecutable (botón derecho, <b>Propiedades</b>, <b>Permisos</b>) y ábrelo con
-      doble clic.</p>
+      doble clic. Tus archivos quedan en la carpeta <code>RUSH64</code> de tu carpeta personal: es la
+      unidad 8 para RUSH. Una versión nueva actualiza todo lo que hay ahí menos <code>home</code>, que
+      es tuyo.</p>
     </div>
     </div>
   </div>
