@@ -284,4 +284,3 @@ body.ru .titulo-juego { color: #ffb000; }
 /* lugar de una captura que todavía falta (solo en la vista previa) */
 .pendiente { background: #222; color: #ffb000; border-radius: 6px; display: grid; place-items: center;
   font-family: monospace; font-size: .9rem; min-height: 80px; aspect-ratio: 16 / 10; }
-body.ru .caja-tapa .boton:not(.lleno) { color: #ffb000; border-color: #ffb000; }
