@@ -7,7 +7,7 @@ vieja, `czayas.github.io/ripworx/`, lleva ahí).
 Tiene tres juegos: **Pothole Rush** para Commodore 64 (versión 1.0.2, PAL, NTSC y Drean, en disco y
 en cartucho EasyFlash), para Commodore 128 (versión 1.0.0, PAL y NTSC, en disco), para MEGA65 (versión 1.0.3) y para ZX Spectrum Next (versión 1.0.0), **Creepin' Crates** para Commodore 128, MEGA65 y ZX Spectrum Next (versión 1.0.0), y **Jumping Jim** para Commodore 64 (versión 1.1.1, PAL, NTSC y Drean; port del juego de roman126 para la ZX
 Spectrum Next, con su permiso). Y una herramienta: **RUSH 64**, un shell estilo Unix para Commodore 64
-(beta, en disco y cartucho EasyFlash, y para Windows y Linux con VICE).
+(beta, en disco y cartucho EasyFlash; los paquetes con VICE para Windows y Linux, más adelante).
 
 ## Qué hay
 
@@ -22,7 +22,7 @@ Spectrum Next, con su permiso). Y una herramienta: **RUSH 64**, un shell estilo 
 | `potholerush/next/` | La página de la ZX Spectrum Next, como la de la MEGA65, y en `img/` sus capturas, el video y los dibujos: los arma `tools/sitio/imagenes_next.py` del repositorio del juego (rama `port-next`). |
 | `jumpingjim/index.html` | La página de Jumping Jim. |
 | `rush/index.html` | La presentación de RUSH (qué es, ELIGE TU MÁQUINA). El logo, en `rush/img/rush-logo.webp`. |
-| `rush/c64/index.html` | La página de RUSH 64: qué trae, ¿cuál uso?, descarga (Windows · Linux · Commodore 64) y la beta. |
+| `rush/c64/index.html` | La página de RUSH 64: qué trae, ¿cuál uso?, descarga (el zip con todos los formatos y la Guía) y la beta. |
 | `rush/c64/img/` | Las capturas en inglés y en castellano (`en-*.png`, `es-*.png`) y el video de la tapa (`tapa.webm`, `tapa.mp4`, `tapa-poster.png`). Se hacen con `tools/sitio/imagenes_rush.py` del repo czayas/rush; las descargas, con `tools/sitio/descargas_rush.sh`. |
 | `jumpingjim/img/` | La ilustración de Carlos para la portada (`portada.webp`, `portada-og.jpg`), los ocho niveles, el título, los récords y el video. El logo arcoíris (`logo.png`) y el cielo del nivel 1 (`fondo.png`) quedan guardados, sin usar por ahora. |
 | `herramientas/jumpingjim-capturas.py` | Saca de VICE las capturas y el video de Jumping Jim. |

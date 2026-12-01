@@ -6,7 +6,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RUSH 64 · RIPworx</title>
-<meta name="description" content="RUSH 64, a Unix-style shell for the Commodore 64: commands, pipes, aliases, color themes, the rc file manager, the red editor, man pages and a tutorial. On disk or EasyFlash cartridge, also for Windows and Linux with the emulator included. Free download, beta.">
+<meta name="description" content="RUSH 64, a Unix-style shell for the Commodore 64: commands, pipes, aliases, color themes, the rc file manager, the red editor, man pages and a tutorial. On disk or EasyFlash cartridge, and in the VICE emulator. Free download, beta.">
 <meta property="og:title" content="RUSH 64">
 <meta property="og:description" content="A Unix-style shell for the Commodore 64.">
 <link rel="icon" href="../../img/icono-rw.png">
@@ -120,123 +120,42 @@
 
 <section class="recuadro" id="descargar">
   <h2><span lang="en">DOWNLOAD</span><span lang="es">DESCARGA</span></h2>
-  <div class="pestanas" role="tablist">
-    <button role="tab" id="p-win" aria-controls="d-win">Windows<small class="tuyo"><span lang="en">Your computer</span><span lang="es">Tu equipo</span></small></button>
-    <button role="tab" id="p-lin" aria-controls="d-lin">Linux<small class="tuyo"><span lang="en">Your computer</span><span lang="es">Tu equipo</span></small></button>
-    <button role="tab" id="p-c64" aria-controls="d-c64">Commodore 64<small class="tuyo"><span lang="en">Your computer</span><span lang="es">Tu equipo</span></small></button>
+  <div class="descarga">
+  <div class="zip">
+    <a class="boton" href="../../descargas/RUSH-C64-0.11.3.zip" download><span lang="en">Download the ZIP</span><span lang="es">Descargar el ZIP</span></a>
+    <p><span lang="en">Version 0.11.3, every format in one zip · 5.6 MB</span><span lang="es">Versión 0.11.3, todos los formatos en un zip · 5,6 MB</span></p>
   </div>
-
-  <div class="panel" role="tabpanel" id="d-win" aria-labelledby="p-win">
-    <h3 class="sin-js">Windows</h3>
-    <div class="descarga">
-    <div class="zip">
-      <a class="boton" href="../../descargas/RUSH-C64-Windows-0.11.3-x64-portable.exe" download><span lang="en">Download the portable</span><span lang="es">Descargar el portátil</span></a>
-      <p><span lang="en">Version 0.11.3 for Windows 10 and 11 (64-bit), a single file, nothing to install</span><span lang="es">Versión 0.11.3 para Windows 10 y 11 (64 bits), un solo archivo, sin instalar nada</span></p>
-    </div>
-    <div>
-      <h3 lang="en">What's inside</h3><h3 lang="es">Qué trae</h3>
-      <ul lang="en"><li>RUSH 64 with a Commodore 64 emulator (VICE) all set up: the cartridge, with a folder as drive 8</li>
-        <li>It starts by itself, in a window, and opens <code>tutor</code> the first time</li></ul>
-      <ul lang="es"><li>RUSH 64 con un emulador de Commodore 64 (VICE) ya preparado: el cartucho, con una carpeta como unidad 8</li>
-        <li>Arranca solo, en una ventana, y abre <code>tutor</code> la primera vez</li></ul>
-    </div>
-    <div>
-      <h3 lang="en">Before you start</h3><h3 lang="es">Antes de empezar</h3>
-      <p class="aviso" lang="en">Windows may say the program comes from an "unknown publisher". Click
-      <b>More info</b> and then <b>Run anyway</b>.</p>
-      <p class="aviso" lang="es">Windows puede avisar que el programa es de un "editor desconocido". Haz clic en
-      <b>Más información</b> y después en <b>Ejecutar de todos modos</b>.</p>
-    </div>
-    </div>
+  <div>
+    <h3 lang="en">What's inside</h3><h3 lang="es">Qué trae</h3>
+    <ul lang="en"><li>Disk images <code>.d64</code>, <code>.d71</code> and <code>.d81</code>, the <code>rush64</code> folder and the EasyFlash cartridge <code>.crt</code> (see <a href="#cual">which one</a>)</li>
+      <li>The User's Guide in English and in Spanish (PDF), a README and the license</li></ul>
+    <ul lang="es"><li>Imágenes de disco <code>.d64</code>, <code>.d71</code> y <code>.d81</code>, la carpeta <code>rush64</code> y el cartucho EasyFlash <code>.crt</code> (mira <a href="#cual">cuál usar</a>)</li>
+      <li>La Guía del usuario en español y en inglés (PDF), un README y la licencia</li></ul>
   </div>
-
-  <div class="panel" role="tabpanel" id="d-lin" aria-labelledby="p-lin">
-    <h3 class="sin-js">Linux</h3>
-    <div class="descarga">
-    <div class="zip">
-      <a class="boton" href="../../descargas/RUSH-C64-Linux-0.11.3-x86_64.AppImage" download><span lang="en">Download the AppImage</span><span lang="es">Descargar el AppImage</span></a>
-      <p><span lang="en">Version 0.11.3 for 64-bit Linux (Ubuntu 24.04, Fedora 39, Debian 13 or newer)</span><span lang="es">Versión 0.11.3 para Linux de 64 bits (Ubuntu 24.04, Fedora 39, Debian 13 o más nuevos)</span></p>
-    </div>
-    <div>
-      <h3 lang="en">What's inside</h3><h3 lang="es">Qué trae</h3>
-      <ul lang="en"><li>RUSH 64 with a Commodore 64 emulator (VICE) all set up, in a single file</li>
-        <li>It opens <code>tutor</code> the first time</li></ul>
-      <ul lang="es"><li>RUSH 64 con un emulador de Commodore 64 (VICE) ya preparado, en un solo archivo</li>
-        <li>Abre <code>tutor</code> la primera vez</li></ul>
-    </div>
-    <div>
-      <h3 lang="en">How to start it</h3><h3 lang="es">Cómo abrirlo</h3>
-      <p lang="en">Make it executable (right click, <b>Properties</b>, <b>Permissions</b>) and open it
-      with a double click. Your files are in the <code>RUSH64</code> folder of your home folder: that
-      is drive 8 for RUSH. A new version updates everything there but <code>home</code>, which is
-      yours.</p>
-      <p lang="es">Hazlo ejecutable (botón derecho, <b>Propiedades</b>, <b>Permisos</b>) y ábrelo con
-      doble clic. Tus archivos quedan en la carpeta <code>RUSH64</code> de tu carpeta personal: es la
-      unidad 8 para RUSH. Una versión nueva actualiza todo lo que hay ahí menos <code>home</code>, que
-      es tuyo.</p>
-    </div>
-    </div>
+  <div>
+    <h3 lang="en">How to load it</h3><h3 lang="es">Cómo cargarlo</h3>
+    <p lang="en">From disk: <code>LOAD"RUSH64",8</code> and <code>RUN</code>. With the cartridge,
+    just turn the machine on. In the <a href="https://vice-emu.sourceforge.io/">VICE</a> emulator
+    (Windows, Linux and macOS), drag <code>rush64.crt</code> or <code>rush64.d64</code> onto its
+    window.</p>
+    <p lang="es">Desde el disco: <code>LOAD"RUSH64",8</code> y <code>RUN</code>. Con el cartucho,
+    solo enciende la máquina. En el emulador <a href="https://vice-emu.sourceforge.io/">VICE</a>
+    (Windows, Linux y macOS), arrastra <code>rush64.crt</code> o <code>rush64.d64</code> a su
+    ventana.</p>
+    <h3 lang="en">Share it</h3><h3 lang="es">Compártelo</h3>
+    <p lang="en">You may copy and share the zip and everything in it, free of charge and for
+    non-commercial purposes, as is and crediting its authors:
+    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> license.</p>
+    <p lang="es">Puedes copiar y compartir el zip y todo lo que trae, gratis y sin fines
+    comerciales, tal cual y diciendo quiénes son sus autores: licencia
+    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es">CC BY-NC-ND 4.0</a>.</p>
   </div>
-
-  <div class="panel" role="tabpanel" id="d-c64" aria-labelledby="p-c64">
-    <h3 class="sin-js">Commodore 64</h3>
-    <div class="descarga">
-    <div class="zip">
-      <a class="boton" href="../../descargas/RUSH-C64-0.11.3.zip" download><span lang="en">Download the ZIP</span><span lang="es">Descargar el ZIP</span></a>
-      <p><span lang="en">Version 0.11.3, every format in one zip</span><span lang="es">Versión 0.11.3, todos los formatos en un zip</span></p>
-    </div>
-    <div>
-      <h3 lang="en">What's inside</h3><h3 lang="es">Qué trae</h3>
-      <ul lang="en"><li>Disk images <code>.d64</code>, <code>.d71</code> and <code>.d81</code>, the <code>rush64</code> folder and the EasyFlash cartridge <code>.crt</code> (see <a href="#cual">which one</a>)</li>
-        <li>The User's Guide in English and in Spanish (PDF), a README and the license</li></ul>
-      <ul lang="es"><li>Imágenes de disco <code>.d64</code>, <code>.d71</code> y <code>.d81</code>, la carpeta <code>rush64</code> y el cartucho EasyFlash <code>.crt</code> (mira <a href="#cual">cuál usar</a>)</li>
-        <li>La Guía del usuario en español y en inglés (PDF), un README y la licencia</li></ul>
-    </div>
-    <div>
-      <h3 lang="en">How to load it</h3><h3 lang="es">Cómo cargarlo</h3>
-      <p lang="en">From disk: <code>LOAD"RUSH64",8</code> and <code>RUN</code>. With the cartridge,
-      just turn the machine on.</p>
-      <p lang="es">Desde el disco: <code>LOAD"RUSH64",8</code> y <code>RUN</code>. Con el cartucho,
-      solo enciende la máquina.</p>
-      <h3 lang="en">Share it</h3><h3 lang="es">Compártelo</h3>
-      <p lang="en">You may copy and share the zip and everything in it, free of charge and for
-      non-commercial purposes, as is and crediting its authors:
-      <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> license.</p>
-      <p lang="es">Puedes copiar y compartir el zip y todo lo que trae, gratis y sin fines
-      comerciales, tal cual y diciendo quiénes son sus autores: licencia
-      <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es">CC BY-NC-ND 4.0</a>.</p>
-    </div>
-    </div>
   </div>
 
   <p class="manual" lang="en">User's Guide: <a href="../../descargas/rush64-user-guide-en-0.11.3.pdf">English</a> · <a href="../../descargas/rush64-user-guide-es-0.11.3.pdf">Spanish</a> (PDF)</p>
   <p class="manual" lang="es">Guía del usuario: <a href="../../descargas/rush64-user-guide-es-0.11.3.pdf">español</a> · <a href="../../descargas/rush64-user-guide-en-0.11.3.pdf">inglés</a> (PDF)</p>
-  <p class="sumas"><span lang="en">Checksums: <a href="../../descargas/RUSH-C64-0.11.3-SHA256SUMS.txt">SHA256SUMS</a> · The Windows and Linux packages include the VICE emulator (GPL 2.0): <a href="../../descargas/RUSH-C64-0.11.3-sources.txt">licenses and source code</a></span><span lang="es">Sumas de verificación: <a href="../../descargas/RUSH-C64-0.11.3-SHA256SUMS.txt">SHA256SUMS</a> · Los paquetes de Windows y Linux traen el emulador VICE (GPL 2.0): <a href="../../descargas/RUSH-C64-0.11.3-sources.txt">licencias y código fuente</a></span></p>
+  <p class="sumas"><span lang="en">Checksums: <a href="../../descargas/RUSH-C64-0.11.3-SHA256SUMS.txt">SHA256SUMS</a></span><span lang="es">Sumas de verificación: <a href="../../descargas/RUSH-C64-0.11.3-SHA256SUMS.txt">SHA256SUMS</a></span></p>
 </section>
-<script>
-(function () {
-  document.documentElement.classList.add('js');
-  var ua = navigator.userAgent, so = /Windows/.test(ua) ? 'win' : (/Linux/.test(ua) && !/Android/.test(ua)) ? 'lin' : 'c64';
-  var botones = document.querySelectorAll('.pestanas [role=tab]');
-  var elegida = so;
-  try { var g = localStorage.getItem('pestana-descarga-rush64'); if (g && document.getElementById('p-' + g)) elegida = g; } catch (e) {}
-  function mostrar(cual) {
-    botones.forEach(function (b) {
-      var si = b.id === 'p-' + cual; b.setAttribute('aria-selected', si); b.tabIndex = si ? 0 : -1;
-      document.getElementById(b.getAttribute('aria-controls')).hidden = !si;
-    });
-  }
-  botones.forEach(function (b, k) {
-    if (b.id === 'p-' + so) b.classList.add('es-tuyo');
-    b.addEventListener('click', function () { var c = b.id.slice(2); mostrar(c); try { localStorage.setItem('pestana-descarga-rush64', c); } catch (e) {} });
-    b.addEventListener('keydown', function (e) {
-      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return;
-      var n = botones[(k + d + botones.length) % botones.length]; n.focus(); n.click();
-    });
-  });
-  mostrar(elegida);
-})();
-</script>
 <section class="recuadro" id="beta">
   <h2><span lang="en">IT'S A BETA: HELP US TEST IT</span><span lang="es">ES UNA BETA: AYÚDANOS A PROBARLO</span></h2>
   <p lang="en">RUSH 64 works, but it is still growing: the Unix tools (<code>grep</code>,
