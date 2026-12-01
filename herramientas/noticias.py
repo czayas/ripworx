@@ -17,7 +17,7 @@ SITIO = 'https://ripworx.dev/'
 EN_INICIO = 5
 PRODUCTOS = {'pr': ('Pothole Rush', 'potholerush/'), 'jj': ('Jumping Jim', 'jumpingjim/'),
              'cc': ("Creepin' Crates", 'creepincrates/'),
-             'ru': ('RUSH', 'rush/'), 'rw': ('RIPworx', '')}
+             'ru': ('RUSH', 'rush/'), 'dm': ('Demos', '#demos'), 'rw': ('RIPworx', '')}
 MESES_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 DIAS_RFC = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
 

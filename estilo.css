@@ -285,3 +285,33 @@ body.ru .logo-rush { width: min(720px, 100%); margin: 0 auto 6px; }
 body.ru .tapa-video { width: min(768px, 100%); margin: 8px auto 0; image-rendering: pixelated; border-radius: 6px; }
 body.ru img.pantalla { width: 100%; image-rendering: pixelated; border-radius: 6px; background: #000; }
 .juego.ru .tapa-mini img.pantalla-mini { background: #000; }
+
+/* La barra de secciones del inicio: queda arriba al bajar por la página */
+html { scroll-behavior: smooth; }
+.secciones { position: sticky; top: 0; z-index: 10; display: flex; justify-content: center; flex-wrap: wrap;
+  gap: 4px 6px; padding: 8px 10px; background: var(--caja); border-top: 1px solid rgba(255,255,255,.15);
+  box-shadow: 0 2px 8px rgba(0,0,0,.25); }
+.secciones a { color: #fff; text-decoration: none; font-weight: bold; letter-spacing: .04em;
+  text-transform: uppercase; font-size: .95rem; padding: 6px 14px; border-radius: 999px; }
+.secciones a:hover, .secciones a:focus-visible { background: rgba(255,255,255,.16); }
+#juegos, #herramientas, #demos, #novedades { scroll-margin-top: 88px; }
+@media (max-width: 420px) { .secciones a { font-size: .82rem; padding: 5px 9px; } }
+
+/* WORLDMAP: el azul del océano y el verde de su mapa */
+body.wm { --caja: #000; --violeta: #0e5a7a; }
+body.wm .boton.lleno { background: #6afe6a; color: #062b06; }
+body.wm .titulo-juego { color: #6afe6a; }
+.juego.wm { --caja: #000; border-color: #0e5a7a; }
+.juego.wm .juego-titulo { color: #6afe6a; }
+.noticia.wm { --color-producto: #0e5a7a; }
+/* CALEIDOS: el fucsia de sus puntos */
+body.ka { --caja: #000; --violeta: #8e1a6e; }
+body.ka .boton.lleno { background: #d84fb5; color: #fff; }
+body.ka .titulo-juego { color: #e07bd0; }
+.juego.ka { --caja: #000; border-color: #8e1a6e; }
+.juego.ka .juego-titulo { color: #e07bd0; }
+.noticia.ka { --color-producto: #8e1a6e; }
+body.wm .tapa-img, body.ka .tapa-video { width: min(768px, 100%); margin: 8px auto 0; image-rendering: pixelated; border-radius: 6px; }
+body.wm img.pantalla, body.ka img.pantalla { width: 100%; image-rendering: pixelated; border-radius: 6px; background: #000; }
+.juego.wm .tapa-mini img.pantalla-mini, .juego.ka .tapa-mini img.pantalla-mini { background: #000; }
+.noticia.dm { --color-producto: #0e5a7a; }

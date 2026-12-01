@@ -8,6 +8,13 @@
   <language>en</language>
   <lastBuildDate>Tue, 01 Dec 2026 12:00:00 -0300</lastBuildDate>
   <item>
+    <title>Demos: New section: DEMOS.</title>
+    <link>https://ripworx.dev/#demos</link>
+    <guid isPermaLink="false">2026-12-01-dm-newsectiondemos</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 -0300</pubDate>
+    <description>Two demos for the Commodore 128, in 40 and 80 columns: WORLDMAP, Seong Je Park&#x27;s world map with 228 cities to explore with the joystick, the keys or a mouse (beta), and CALEIDOS, two kaleidoscopes, in dots and in PETSCII characters, that draw and erase themselves endlessly.</description>
+  </item>
+  <item>
     <title>RUSH 64 is here: a Unix-style shell for the Commodore 64.</title>
     <link>https://ripworx.dev/rush/c64/</link>
     <guid isPermaLink="false">2026-12-01-ru-rush64ishereaunixstyleshellforthecommodo</guid>
