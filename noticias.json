@@ -1,6 +1,9 @@
 {
   "_LEEME": "Las novedades del sitio, de la más nueva a la más vieja. Después de cambiar este archivo: python3 herramientas/noticias.py (escribe la sección del inicio, noticias/index.html, noticias.xml y news.xml). producto: pr (Pothole Rush), jj (Jumping Jim), cc (Creepin' Crates), ru (RUSH), dm (Demos) o rw (RIPworx). enlace: a dónde lleva la noticia, relativo a la raíz del sitio.",
   "noticias": [
+    {"fecha": "2026-12-02", "producto": "dm", "enlace": "worldmap/",
+     "es": {"titulo": "WORLDMAP 1.0.0.", "texto": "El mapa del mundo de Seong Je Park para la Commodore 128 deja de ser beta. La versión de 40 columnas ahora está escrita entera en lenguaje de máquina: el mapa aparece al instante, la demo empieza enseguida y la cruz recorre el mapa con suavidad, como en 80 columnas."},
+     "en": {"titulo": "WORLDMAP 1.0.0.", "texto": "Seong Je Park's world map for the Commodore 128 is out of beta. The 40-column version is now written entirely in machine language: the map appears instantly, the demo starts right away and the cross glides smoothly over the map, just like in 80 columns."}},
     {"fecha": "2026-12-01", "producto": "dm", "enlace": "#demos",
      "es": {"titulo": "Nueva sección: DEMOS.", "texto": "Estrenamos dos demos para la Commodore 128, en 40 y 80 columnas: WORLDMAP, el mapa del mundo de Seong Je Park con 228 ciudades para recorrer con el joystick, las teclas o un mouse (beta), y CALEIDOS, dos caleidoscopios, de puntos y de caracteres PETSCII, que se dibujan y se borran sin fin."},
      "en": {"titulo": "New section: DEMOS.", "texto": "Two demos for the Commodore 128, in 40 and 80 columns: WORLDMAP, Seong Je Park's world map with 228 cities to explore with the joystick, the keys or a mouse (beta), and CALEIDOS, two kaleidoscopes, in dots and in PETSCII characters, that draw and erase themselves endlessly."}},

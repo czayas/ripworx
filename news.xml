@@ -6,7 +6,14 @@
   <atom:link href="https://ripworx.dev/news.xml" rel="self" type="application/rss+xml"/>
   <description>Software for retro computers. Made in Asunción, Paraguay.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 01 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <item>
+    <title>Demos: WORLDMAP 1.0.0.</title>
+    <link>https://ripworx.dev/worldmap/</link>
+    <guid isPermaLink="false">2026-12-02-dm-worldmap100</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 -0300</pubDate>
+    <description>Seong Je Park&#x27;s world map for the Commodore 128 is out of beta. The 40-column version is now written entirely in machine language: the map appears instantly, the demo starts right away and the cross glides smoothly over the map, just like in 80 columns.</description>
+  </item>
   <item>
     <title>Demos: New section: DEMOS.</title>
     <link>https://ripworx.dev/#demos</link>

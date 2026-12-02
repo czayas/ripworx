@@ -8,7 +8,7 @@ Tiene tres juegos: **Pothole Rush** para Commodore 64 (versión 1.0.2, PAL, NTSC
 en cartucho EasyFlash), para Commodore 128 (versión 1.0.0, PAL y NTSC, en disco), para MEGA65 (versión 1.0.3) y para ZX Spectrum Next (versión 1.0.0), **Creepin' Crates** para Commodore 128, MEGA65 y ZX Spectrum Next (versión 1.0.0), y **Jumping Jim** para Commodore 64 (versión 1.1.1, PAL, NTSC y Drean; port del juego de roman126 para la ZX
 Spectrum Next, con su permiso). Y una herramienta: **RUSH 64**, un shell estilo Unix para Commodore 64
 (beta, en disco y cartucho EasyFlash; los paquetes con VICE para Windows y Linux, más adelante).
-Y dos demos para Commodore 128: **WORLDMAP** (el mapa del mundo de Seong Je Park, 0.6.1 beta) y
+Y dos demos para Commodore 128: **WORLDMAP** (el mapa del mundo de Seong Je Park, 1.0.0) y
 **CALEIDOS** (con CALEIDOS-PETSCII, 0.2.0). El inicio tiene una barra fija con las secciones:
 Juegos, Herramientas, Demos y Novedades.
 
