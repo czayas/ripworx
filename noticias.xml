@@ -8,6 +8,13 @@
   <language>es</language>
   <lastBuildDate>Fri, 04 Dec 2026 12:00:00 -0300</lastBuildDate>
   <item>
+    <title>RUSH 64 0.11.12: las herramientas de Unix.</title>
+    <link>https://ripworx.dev/rush/c64/</link>
+    <guid isPermaLink="false">2026-12-04-ru-rush6401112theunixtools</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 -0300</pubDate>
+    <description>Llegan grep, sort, find, tree, du, head, tail, wc y más para trabajar con textos y tuberías; mkfs, fsck y label para tus discos; sidplay para escuchar la música del SID, y scripts con #!. Sigue siendo beta: cuéntanos cómo te va.</description>
+  </item>
+  <item>
     <title>Demos: WORLDMAP 1.1.0 y PARAGUAY 1.0.0.</title>
     <link>https://ripworx.dev/worldmap/</link>
     <guid isPermaLink="false">2026-12-04-dm-worldmap110andparaguay100</guid>
