@@ -21,7 +21,7 @@
   <button class="idioma" type="button"><span lang="en">Español</span><span lang="es">English</span></button>
   <h1 class="oculto">RUSH 64</h1>
   <img class="logo-rush" src="../img/rush-logo.webp" width="1200" height="300" alt="RUSH">
-  <p class="subtitulo"><span lang="en">a Unix-style shell for the Commodore 64 · version 0.11.5 (beta)</span><span lang="es">un shell estilo Unix para la Commodore 64 · versión 0.11.5 (beta)</span></p>
+  <p class="subtitulo"><span lang="en">a Unix-style shell for the Commodore 64 · version 0.11.12 (beta)</span><span lang="es">un shell estilo Unix para la Commodore 64 · versión 0.11.12 (beta)</span></p>
   <video class="tapa-video" autoplay muted loop playsinline poster="img/tapa-poster.png" width="768" height="544">
     <source src="img/tapa.webm" type="video/webm">
     <source src="img/tapa.mp4" type="video/mp4">
@@ -52,28 +52,33 @@
 <section class="recuadro">
   <h2><span lang="en">WHAT'S INSIDE</span><span lang="es">QUÉ TRAE</span></h2>
   <ul lang="en">
-    <li><b>Commands</b>: <code>ls</code>, <code>cd</code>, <code>cp</code>, <code>mv</code>, <code>rm</code>, <code>mkdir</code>, <code>cat</code>, <code>more</code>, <code>less</code>, <code>echo</code>, <code>df</code>, <code>lsblk</code>, <code>free</code>, <code>uptime</code>, <code>uname</code>...</li>
-    <li><b>The shell</b>: pipes (<code>|</code>), redirection (<code>&gt;</code>, <code>&gt;&gt;</code>, <code>&lt;</code>, <code>/dev/null</code>), aliases, variables, <code>PATH</code>, your own prompt with <code>PS1</code>, history and completion, and a <code>.rushrc</code> that runs at startup</li>
+    <li><b>Commands</b>: <code>ls</code>, <code>cd</code>, <code>cp</code>, <code>mv</code>, <code>rm</code>, <code>mkdir</code>, <code>cat</code>, <code>less</code>, <code>echo</code>, <code>df</code>, <code>free</code>, <code>uname</code>...</li>
+    <li><b>Unix tools</b>: <code>grep</code>, <code>sort</code>, <code>head</code>, <code>tail</code>, <code>wc</code>, <code>uniq</code>, <code>cmp</code>, <code>find</code>, <code>tree</code>, <code>du</code>, <code>which</code>, <code>file</code>, <code>touch</code>, <code>seq</code> and more to chain with pipes, and <code>mkfs</code>, <code>fsck</code>, <code>label</code> for your disks</li>
+    <li><b>The shell</b>: pipes (<code>|</code>), redirection (<code>&gt;</code>, <code>&gt;&gt;</code>, <code>&lt;</code>, <code>/dev/null</code>), aliases, variables, <code>PATH</code>, your own prompt with <code>PS1</code>, history and completion, a <code>.rushrc</code> that runs at startup, and scripts with <code>#!</code></li>
     <li><b>rc</b>, a file manager in the style of Midnight Commander: two panels, copy and move whole folders, a viewer with hex mode, menus and color themes</li>
     <li><b>Four editors</b>: red (like the DOS EDIT, with menus), atto (like nano), rvi (like vi) and rove (like emacs)</li>
     <li><b>Help</b>: <code>help</code> and <code>man</code> pages for every command, <code>tutor</code> for beginners, and the User's Guide in PDF</li>
+    <li><b>sidplay</b>, to listen to SID music, with the songs of Pothole Rush and Creepin' Crates</li>
     <li><b>Ten color themes</b> and your own, in English or in Spanish (<code>LANG</code>), and <code>rushfetch</code> to show it off</li>
   </ul>
   <ul lang="es">
-    <li><b>Comandos</b>: <code>ls</code>, <code>cd</code>, <code>cp</code>, <code>mv</code>, <code>rm</code>, <code>mkdir</code>, <code>cat</code>, <code>more</code>, <code>less</code>, <code>echo</code>, <code>df</code>, <code>lsblk</code>, <code>free</code>, <code>uptime</code>, <code>uname</code>...</li>
-    <li><b>El shell</b>: tuberías (<code>|</code>), redirección (<code>&gt;</code>, <code>&gt;&gt;</code>, <code>&lt;</code>, <code>/dev/null</code>), alias, variables, <code>PATH</code>, tu propio prompt con <code>PS1</code>, historial y autocompletar, y un <code>.rushrc</code> que se ejecuta al arrancar</li>
+    <li><b>Comandos</b>: <code>ls</code>, <code>cd</code>, <code>cp</code>, <code>mv</code>, <code>rm</code>, <code>mkdir</code>, <code>cat</code>, <code>less</code>, <code>echo</code>, <code>df</code>, <code>free</code>, <code>uname</code>...</li>
+    <li><b>Herramientas de Unix</b>: <code>grep</code>, <code>sort</code>, <code>head</code>, <code>tail</code>, <code>wc</code>, <code>uniq</code>, <code>cmp</code>, <code>find</code>, <code>tree</code>, <code>du</code>, <code>which</code>, <code>file</code>, <code>touch</code>, <code>seq</code> y más para encadenar con tuberías, y <code>mkfs</code>, <code>fsck</code>, <code>label</code> para tus discos</li>
+    <li><b>El shell</b>: tuberías (<code>|</code>), redirección (<code>&gt;</code>, <code>&gt;&gt;</code>, <code>&lt;</code>, <code>/dev/null</code>), alias, variables, <code>PATH</code>, tu propio prompt con <code>PS1</code>, historial y autocompletar, un <code>.rushrc</code> que se ejecuta al arrancar, y scripts con <code>#!</code></li>
     <li><b>rc</b>, un administrador de archivos al estilo de Midnight Commander: dos paneles, copiar y mover carpetas enteras, un visor con modo hexadecimal, menús y temas de colores</li>
     <li><b>Cuatro editores</b>: red (como el EDIT del DOS, con menús), atto (como nano), rvi (como vi) y rove (como emacs)</li>
     <li><b>Ayuda</b>: <code>help</code> y páginas de <code>man</code> para cada comando, <code>tutor</code> para empezar, y la Guía del usuario en PDF</li>
+    <li><b>sidplay</b>, para escuchar música del SID, con los temas de Pothole Rush y Creepin' Crates</li>
     <li><b>Diez temas de colores</b> y los tuyos propios, en español o en inglés (<code>LANG</code>), y <code>rushfetch</code> para lucirlo</li>
   </ul>
   <div class="galeria">
     <figure><img class="pantalla" lang="en" src="img/en-prompt.png" width="768" height="544" loading="lazy" alt="The RUSH prompt with ls -l"><img class="pantalla" lang="es" src="img/es-prompt.png" width="768" height="544" loading="lazy" alt="El prompt de RUSH con ls -l"><figcaption><span lang="en">The prompt and <code>ls -l</code></span><span lang="es">El prompt y <code>ls -l</code></span></figcaption></figure>
-    <figure><img class="pantalla" lang="en" src="img/en-tuberias.png" width="768" height="544" loading="lazy" alt="Redirection and a pipe"><img class="pantalla" lang="es" src="img/es-tuberias.png" width="768" height="544" loading="lazy" alt="Redirección y una tubería"><figcaption><span lang="en">Pipes</span><span lang="es">Tuberías</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-tuberias.png" width="768" height="544" loading="lazy" alt="Redirection and a pipe with grep"><img class="pantalla" lang="es" src="img/es-tuberias.png" width="768" height="544" loading="lazy" alt="Redirección y una tubería con grep"><figcaption><span lang="en">Pipes</span><span lang="es">Tuberías</span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-rc.png" width="768" height="544" loading="lazy" alt="rc with its two panels"><img class="pantalla" lang="es" src="img/es-rc.png" width="768" height="544" loading="lazy" alt="rc con sus dos paneles"><figcaption><span lang="en">rc, the file manager</span><span lang="es">rc, el administrador de archivos</span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-red.png" width="768" height="544" loading="lazy" alt="The red editor with the readme"><img class="pantalla" lang="es" src="img/es-red.png" width="768" height="544" loading="lazy" alt="El editor red con el readme"><figcaption><span lang="en">red, the editor</span><span lang="es">red, el editor</span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-man.png" width="768" height="544" loading="lazy" alt="The manual page of ls"><img class="pantalla" lang="es" src="img/es-man.png" width="768" height="544" loading="lazy" alt="La página del manual de ls"><figcaption><span lang="en"><code>man</code> and <code>less</code></span><span lang="es"><code>man</code> y <code>less</code></span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-temas.png" width="768" height="544" loading="lazy" alt="The amber theme and rushfetch"><img class="pantalla" lang="es" src="img/es-temas.png" width="768" height="544" loading="lazy" alt="El tema ámbar y rushfetch"><figcaption><span lang="en">Color themes</span><span lang="es">Temas de colores</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-sidplay.png" width="768" height="544" loading="lazy" alt="sidplay playing the Pothole Rush music"><img class="pantalla" lang="es" src="img/es-sidplay.png" width="768" height="544" loading="lazy" alt="sidplay tocando la música de Pothole Rush"><figcaption><span lang="en">sidplay, SID music</span><span lang="es">sidplay, la música del SID</span></figcaption></figure>
   </div>
 </section>
 
@@ -92,12 +97,12 @@
     <tbody>
       <tr><td><b lang="en">One 1541 or 1571</b><b lang="es">Una 1541 o 1571</b></td>
         <td><span class="rotulo"><span lang="en">Image:</span><span lang="es">Imagen:</span></span><code>rush64.d64</code> <small>(8)</small></td>
-        <td><span class="rotulo"><span lang="en">What you get:</span><span lang="es">Qué trae:</span></span><span lang="en">Everything but the manual pages: <code>man</code> needs the extra disk.</span>
-            <span lang="es">Todo menos las páginas del manual: <code>man</code> necesita el disco extra.</span></td></tr>
+        <td><span class="rotulo"><span lang="en">What you get:</span><span lang="es">Qué trae:</span></span><span lang="en">The shell, rc, red, atto, less, <code>grep</code>, <code>head</code>, <code>tail</code>, <code>wc</code> and the help. The rest is on the extra disk.</span>
+            <span lang="es">El shell, rc, red, atto, less, <code>grep</code>, <code>head</code>, <code>tail</code>, <code>wc</code> y la ayuda. Lo demás está en el disco extra.</span></td></tr>
       <tr><td><b lang="en">Two drives</b><b lang="es">Dos disqueteras</b></td>
         <td><span class="rotulo"><span lang="en">Image:</span><span lang="es">Imagen:</span></span><code>rush64.d64</code> <small>(8)</small> + <code>rush64-extra.d64</code> <small>(9)</small></td>
-        <td><span class="rotulo"><span lang="en">What you get:</span><span lang="es">Qué trae:</span></span><span lang="en">Everything: the second disk adds the manual pages, and RUSH finds it by itself.</span>
-            <span lang="es">Todo: el segundo disco suma las páginas del manual, y RUSH lo encuentra solo.</span></td></tr>
+        <td><span class="rotulo"><span lang="en">What you get:</span><span lang="es">Qué trae:</span></span><span lang="en">Everything: the second disk adds the manual pages, the other Unix tools, rvi, rove and sidplay with its music, and RUSH finds it by itself.</span>
+            <span lang="es">Todo: el segundo disco suma las páginas del manual, las demás herramientas de Unix, rvi, rove y sidplay con su música, y RUSH lo encuentra solo.</span></td></tr>
       <tr><td><b lang="en">SD2IEC, Ultimate or VICE</b><b lang="es">SD2IEC, Ultimate o VICE</b></td>
         <td><span class="rotulo"><span lang="en">Image:</span><span lang="es">Imagen:</span></span><code>rush64/</code> <small><span lang="en">(folder)</span><span lang="es">(carpeta)</span></small></td>
         <td><span class="rotulo"><span lang="en">What you get:</span><span lang="es">Qué trae:</span></span><span lang="en">Everything, in real folders: <code>/bin</code>, <code>/etc</code>, <code>/home</code>, <code>/usr/man</code> and <code>/tmp</code> for the pipes.</span>
@@ -116,8 +121,8 @@
   <h2><span lang="en">DOWNLOAD</span><span lang="es">DESCARGA</span></h2>
   <div class="descarga">
   <div class="zip">
-    <a class="boton" href="../../descargas/RUSH-C64-0.11.5.zip" download><span lang="en">Download the ZIP</span><span lang="es">Descargar el ZIP</span></a>
-    <p><span lang="en">Version 0.11.5, every format in one zip · 5.5 MB</span><span lang="es">Versión 0.11.5, todos los formatos en un zip · 5,5 MB</span></p>
+    <a class="boton" href="../../descargas/RUSH-C64-0.11.12.zip" download><span lang="en">Download the ZIP</span><span lang="es">Descargar el ZIP</span></a>
+    <p><span lang="en">Version 0.11.12, every format in one zip · 5.9 MB</span><span lang="es">Versión 0.11.12, todos los formatos en un zip · 5,9 MB</span></p>
   </div>
   <div>
     <h3 lang="en">What's inside</h3><h3 lang="es">Qué trae</h3>
@@ -146,19 +151,19 @@
   </div>
   </div>
 
-  <p class="manual" lang="en">User's Guide: <a href="../../descargas/rush64-user-guide-en-0.11.5.pdf">English</a> · <a href="../../descargas/rush64-user-guide-es-0.11.5.pdf">Spanish</a> (PDF)</p>
-  <p class="manual" lang="es">Guía del usuario: <a href="../../descargas/rush64-user-guide-es-0.11.5.pdf">español</a> · <a href="../../descargas/rush64-user-guide-en-0.11.5.pdf">inglés</a> (PDF)</p>
-  <p class="sumas"><span lang="en">Checksums: <a href="../../descargas/RUSH-C64-0.11.5-SHA256SUMS.txt">SHA256SUMS</a></span><span lang="es">Sumas de verificación: <a href="../../descargas/RUSH-C64-0.11.5-SHA256SUMS.txt">SHA256SUMS</a></span></p>
+  <p class="manual" lang="en">User's Guide: <a href="../../descargas/rush64-user-guide-en-0.11.12.pdf">English</a> · <a href="../../descargas/rush64-user-guide-es-0.11.12.pdf">Spanish</a> (PDF)</p>
+  <p class="manual" lang="es">Guía del usuario: <a href="../../descargas/rush64-user-guide-es-0.11.12.pdf">español</a> · <a href="../../descargas/rush64-user-guide-en-0.11.12.pdf">inglés</a> (PDF)</p>
+  <p class="sumas"><span lang="en">Checksums: <a href="../../descargas/RUSH-C64-0.11.12-SHA256SUMS.txt">SHA256SUMS</a></span><span lang="es">Sumas de verificación: <a href="../../descargas/RUSH-C64-0.11.12-SHA256SUMS.txt">SHA256SUMS</a></span></p>
 </section>
 <section class="recuadro" id="beta">
   <h2><span lang="en">IT'S A BETA: HELP US TEST IT</span><span lang="es">ES UNA BETA: AYÚDANOS A PROBARLO</span></h2>
-  <p lang="en">RUSH 64 works, but it is still growing: the Unix tools (<code>grep</code>,
-  <code>find</code>, <code>sort</code>...), scripts and more are on the way. If you try it, on a real
+  <p lang="en">RUSH 64 works, but it is still growing: scripts with <code>if</code> and
+  <code>while</code>, fast loading and more are on the way. If you try it, on a real
   machine or in an emulator, tell us how it goes on the
   <a href="https://discord.gg/C29FM4vkzX">RIPworx Discord</a>: what works, what fails, and on which
   drive.</p>
-  <p lang="es">RUSH 64 funciona, pero sigue creciendo: vienen las herramientas de Unix
-  (<code>grep</code>, <code>find</code>, <code>sort</code>...), los scripts y más. Si lo pruebas, en
+  <p lang="es">RUSH 64 funciona, pero sigue creciendo: vienen los scripts con <code>if</code> y
+  <code>while</code>, la carga rápida y más. Si lo pruebas, en
   la máquina real o en un emulador, cuéntanos cómo te va en el
   <a href="https://discord.gg/C29FM4vkzX">Discord de RIPworx</a>: qué anda, qué falla y en qué
   unidad.</p>
