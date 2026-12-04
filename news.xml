@@ -6,7 +6,14 @@
   <atom:link href="https://ripworx.dev/news.xml" rel="self" type="application/rss+xml"/>
   <description>Software for retro computers. Made in Asunción, Paraguay.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <item>
+    <title>Demos: WORLDMAP 1.1.0 and PARAGUAY 1.0.0.</title>
+    <link>https://ripworx.dev/worldmap/</link>
+    <guid isPermaLink="false">2026-12-04-dm-worldmap110andparaguay100</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 -0300</pubDate>
+    <description>Seong Je Park&#x27;s Commodore 128 disk adds his map of Paraguay: the 18 departments with the seat of each district, and Asunción with its 68 neighborhoods. It boots straight into a menu, and you can now explore it with the cursor keys too.</description>
+  </item>
   <item>
     <title>Demos: WORLDMAP 1.0.0.</title>
     <link>https://ripworx.dev/worldmap/</link>

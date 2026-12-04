@@ -1,6 +1,9 @@
 {
   "_LEEME": "Las novedades del sitio, de la más nueva a la más vieja. Después de cambiar este archivo: python3 herramientas/noticias.py (escribe la sección del inicio, noticias/index.html, noticias.xml y news.xml). producto: pr (Pothole Rush), jj (Jumping Jim), cc (Creepin' Crates), ru (RUSH), dm (Demos) o rw (RIPworx). enlace: a dónde lleva la noticia, relativo a la raíz del sitio.",
   "noticias": [
+    {"fecha": "2026-12-04", "producto": "dm", "enlace": "worldmap/",
+     "es": {"titulo": "WORLDMAP 1.1.0 y PARAGUAY 1.0.0.", "texto": "El disco de Seong Je Park para la Commodore 128 suma su mapa de Paraguay: los 18 departamentos con la sede de cada distrito, y Asunción con sus 68 barrios. Arranca solo en un menú, y ahora también se recorre con las teclas del cursor."},
+     "en": {"titulo": "WORLDMAP 1.1.0 and PARAGUAY 1.0.0.", "texto": "Seong Je Park's Commodore 128 disk adds his map of Paraguay: the 18 departments with the seat of each district, and Asunción with its 68 neighborhoods. It boots straight into a menu, and you can now explore it with the cursor keys too."}},
     {"fecha": "2026-12-02", "producto": "dm", "enlace": "worldmap/",
      "es": {"titulo": "WORLDMAP 1.0.0.", "texto": "El mapa del mundo de Seong Je Park para la Commodore 128 deja de ser beta. La versión de 40 columnas ahora está escrita entera en lenguaje de máquina: el mapa aparece al instante, la demo empieza enseguida y la cruz recorre el mapa con suavidad, como en 80 columnas."},
      "en": {"titulo": "WORLDMAP 1.0.0.", "texto": "Seong Je Park's world map for the Commodore 128 is out of beta. The 40-column version is now written entirely in machine language: the map appears instantly, the demo starts right away and the cross glides smoothly over the map, just like in 80 columns."}},
