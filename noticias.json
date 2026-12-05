@@ -1,6 +1,9 @@
 {
   "_LEEME": "Las novedades del sitio, de la más nueva a la más vieja. Después de cambiar este archivo: python3 herramientas/noticias.py (escribe la sección del inicio, noticias/index.html, noticias.xml y news.xml). producto: pr (Pothole Rush), jj (Jumping Jim), cc (Creepin' Crates), ru (RUSH), dm (Demos) o rw (RIPworx). enlace: a dónde lleva la noticia, relativo a la raíz del sitio.",
   "noticias": [
+    {"fecha": "2026-12-05", "producto": "ru", "enlace": "rush/c64/#guias",
+     "es": {"titulo": "Las guías de RUSH 64.", "texto": "Además de la Guía del usuario, ya puedes bajar las de Rush Commander, los editores de textos y sidplay, en español y en inglés, en homenaje a los manuales de la Commodore 64."},
+     "en": {"titulo": "The RUSH 64 guides.", "texto": "Besides the User's Guide, you can now download the guides to Rush Commander, the text editors and sidplay, in English and Spanish, in homage to the Commodore 64 manuals."}},
     {"fecha": "2026-12-04", "producto": "ru", "enlace": "rush/c64/",
      "es": {"titulo": "RUSH 64 0.11.12: las herramientas de Unix.", "texto": "Llegan grep, sort, find, tree, du, head, tail, wc y más para trabajar con textos y tuberías; mkfs, fsck y label para tus discos; sidplay para escuchar la música del SID, y scripts con #!. Sigue siendo beta: cuéntanos cómo te va."},
      "en": {"titulo": "RUSH 64 0.11.12: the Unix tools.", "texto": "Here come grep, sort, find, tree, du, head, tail, wc and more for working with text and pipes; mkfs, fsck and label for your disks; sidplay to listen to SID music, and scripts with #!. Still a beta: let us know how it goes."}},

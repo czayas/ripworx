@@ -315,3 +315,11 @@ body.wm .tapa-img, body.ka .tapa-video { width: min(768px, 100%); margin: 8px au
 body.wm img.pantalla, body.ka img.pantalla { width: 100%; image-rendering: pixelated; border-radius: 6px; background: #000; }
 .juego.wm .tapa-mini img.pantalla-mini, .juego.ka .tapa-mini img.pantalla-mini { background: #000; }
 .noticia.dm { --color-producto: #0e5a7a; }
+
+/* Las guías de RUSH 64: tapa, título, una línea y los dos idiomas */
+.guias { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 24px; margin-top: 18px; }
+.guia { flex: 0 1 calc(50% - 12px); max-width: 440px; text-align: center; }
+.guia img { width: min(300px, 100%); height: auto; border-radius: 4px; box-shadow: 0 6px 18px rgba(0,0,0,.45); }
+.guia h3 { margin: 14px 0 4px; }
+.guia .botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+@media (max-width: 619px) { .guia { flex-basis: 100%; } }

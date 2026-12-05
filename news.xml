@@ -6,7 +6,14 @@
   <atom:link href="https://ripworx.dev/news.xml" rel="self" type="application/rss+xml"/>
   <description>Software for retro computers. Made in Asunción, Paraguay.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 04 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <item>
+    <title>RUSH: The RUSH 64 guides.</title>
+    <link>https://ripworx.dev/rush/c64/#guias</link>
+    <guid isPermaLink="false">2026-12-05-ru-therush64guides</guid>
+    <pubDate>Sat, 05 Dec 2026 12:00:00 -0300</pubDate>
+    <description>Besides the User&#x27;s Guide, you can now download the guides to Rush Commander, the text editors and sidplay, in English and Spanish, in homage to the Commodore 64 manuals.</description>
+  </item>
   <item>
     <title>RUSH 64 0.11.12: the Unix tools.</title>
     <link>https://ripworx.dev/rush/c64/</link>
