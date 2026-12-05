@@ -24,7 +24,7 @@ Juegos, Herramientas, Demos y Novedades.
 | `potholerush/c128/` | La página de la Commodore 128 (como la de la MEGA65, con una sola descarga: el zip con el disco y los manuales) y, en `img/`, sus capturas, el video y los dibujos: los arma `tools/sitio/imagenes_c128.py` del repositorio del juego (rama `etapa3-vicii`). |
 | `potholerush/next/` | La página de la ZX Spectrum Next, como la de la MEGA65, y en `img/` sus capturas, el video y los dibujos: los arma `tools/sitio/imagenes_next.py` del repositorio del juego (rama `port-next`). |
 | `jumpingjim/index.html` | La página de Jumping Jim. |
-| `rush/index.html` | La presentación de RUSH (qué es, ELIGE TU MÁQUINA). El logo, en `rush/img/rush-logo.webp`. |
+| `rush/index.html` | La presentación de RUSH (qué es, ELIGE TU MÁQUINA). El logo, en `rush/img/rush-logo.svg` (el de las tapas de las guías). |
 | `rush/c64/index.html` | La página de RUSH 64: qué trae, ¿cuál uso?, descarga (el zip con todos los formatos y la Guía) y la beta. |
 | `rush/c64/img/` | Las capturas en inglés y en castellano (`en-*.png`, `es-*.png`) y el video de la tapa (`tapa.webm`, `tapa.mp4`, `tapa-poster.png`). Se hacen con `tools/sitio/imagenes_rush.py` del repo czayas/rush; las descargas, con `tools/sitio/descargas_rush.sh`. |
 | `worldmap/index.html`, `worldmap/img/` | La página de WORLDMAP y sus capturas (`tools/sitio/imagenes_worldmap.py` y `descargas_worldmap.sh` de czayas/worldmap). |

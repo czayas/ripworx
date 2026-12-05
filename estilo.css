@@ -272,18 +272,25 @@ body.cc .caja-tapa .subtitulo { margin-top: 18px; }
 /* un título que no se ve (la ilustración ya lo trae) pero que leen los lectores de pantalla y los buscadores */
 .oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* RUSH: el negro de la terminal y el ámbar de los monitores de fósforo */
-body.ru { --caja: #000; --violeta: #8a5a00; }   /* el negro del logo de RUSH */
-body.ru .boton.lleno { background: #ffb000; color: #1a1200; }
-body.ru .boton.lleno:hover { background: #ffc340; }
-body.ru .zip { background: #fbf4e6; }
-body.ru .titulo-juego { color: #ffb000; }
-.juego.ru { --caja: #000; border-color: #c88a00; }
-.juego.ru .juego-titulo { color: #ffb000; }
-.noticia.ru { --color-producto: #8a5a00; }
-body.ru .logo-rush { width: min(720px, 100%); margin: 0 auto 6px; }
-body.ru .tapa-video { width: min(768px, 100%); margin: 8px auto 0; image-rendering: pixelated; border-radius: 6px; }
-body.ru img.pantalla { width: 100%; image-rendering: pixelated; border-radius: 6px; background: #000; }
+/* RUSH: el tema de las tapas de sus guías (5/12/2026): degradado azul marino, letras blancas y las
+   seis rayas de colores del logo; el botón principal en el amarillo de las rayas */
+body.ru { --caja: linear-gradient(180deg, #15214f 0%, #1c2f72 55%, #294ca4 100%); --violeta: #24408f; }
+body.ru .caja-tapa { padding-bottom: 12px; }
+body.ru .caja-tapa::after, .juego.ru .tapa-mini::before { content: ""; position: absolute; left: 0; right: 0; height: 12px;
+  background: linear-gradient(180deg, #d50000 0 2px, #f17300 2px 4px, #f0e504 4px 6px, #1893de 6px 8px, #0804b4 8px 10px, #a20ad6 10px 12px); }
+body.ru .caja-tapa::after { bottom: 0; }
+body.ru .boton.lleno { background: #f0e504; color: #15214f; }
+body.ru .boton.lleno:hover { background: #fff36a; }
+body.ru .zip { background: #eef2fb; }
+body.ru .titulo-juego { color: #fff; }
+.juego.ru { --caja: linear-gradient(180deg, #15214f 0%, #1c2f72 55%, #294ca4 100%); border-color: #3a5fc0; }
+.juego.ru .tapa-mini { position: relative; padding-top: 30px; }
+.juego.ru .tapa-mini::before { top: 0; }
+.juego.ru .juego-titulo { color: #fff; letter-spacing: .04em; }
+.noticia.ru { --color-producto: #24408f; }
+body.ru .logo-rush { width: min(720px, 100%); height: auto; margin: 0 auto 6px; padding: 40px 0 20px; }
+body.ru .tapa-video { width: min(768px, 100%); margin: 8px auto 0; image-rendering: pixelated; border-radius: 6px; box-shadow: 0 6px 18px rgba(0,0,0,.45); }
+body.ru img.pantalla { width: 100%; image-rendering: pixelated; border-radius: 6px; background: #000; box-shadow: 0 6px 18px rgba(0,0,0,.45); }
 .juego.ru .tapa-mini img.pantalla-mini { background: #000; }
 
 /* La barra de secciones del inicio: queda arriba al bajar por la página */
