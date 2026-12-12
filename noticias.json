@@ -1,6 +1,9 @@
 {
   "_LEEME": "Las novedades del sitio, de la más nueva a la más vieja. Después de cambiar este archivo: python3 herramientas/noticias.py (escribe la sección del inicio, noticias/index.html, noticias.xml y news.xml). producto: pr (Pothole Rush), jj (Jumping Jim), cc (Creepin' Crates), ru (RUSH), dm (Demos) o rw (RIPworx). enlace: a dónde lleva la noticia, relativo a la raíz del sitio.",
   "noticias": [
+    {"fecha": "2026-12-12", "producto": "ru", "enlace": "rush/c64/",
+     "es": {"titulo": "RUSH 64 0.13.2: 80 columnas.", "texto": "mode 80 le da a la Commodore 64 sola 80 columnas dibujadas por software, y rc, less, man, los editores y sidplay también las usan. RUSH ahora va en su cartucho EasyFlash, con su carpeta en un SD2IEC, la Ultimate o VICE. Nuevo: la Guía de referencia del programador y su kit, para escribir tus propios comandos."},
+     "en": {"titulo": "RUSH 64 0.13.2: 80 columns.", "texto": "mode 80 gives the plain Commodore 64 80 columns drawn by software, and rc, less, man, the editors and sidplay use them too. RUSH now runs from its EasyFlash cartridge with its folder on an SD2IEC, the Ultimate or VICE. New: the Programmer's Reference Guide and its kit, to write your own commands."}},
     {"fecha": "2026-12-05", "producto": "ru", "enlace": "rush/c64/#guias",
      "es": {"titulo": "Las guías de RUSH 64.", "texto": "Además de la Guía del usuario, ya puedes bajar las de Rush Commander, los editores de textos y sidplay, en español y en inglés, en homenaje a los manuales de la Commodore 64."},
      "en": {"titulo": "The RUSH 64 guides.", "texto": "Besides the User's Guide, you can now download the guides to Rush Commander, the text editors and sidplay, in English and Spanish, in homage to the Commodore 64 manuals."}},

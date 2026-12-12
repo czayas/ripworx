@@ -6,7 +6,14 @@
   <atom:link href="https://ripworx.dev/noticias.xml" rel="self" type="application/rss+xml"/>
   <description>Software para computadoras retro. Hecho en Asunción, Paraguay.</description>
   <language>es</language>
-  <lastBuildDate>Sat, 05 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <item>
+    <title>RUSH 64 0.13.2: 80 columnas.</title>
+    <link>https://ripworx.dev/rush/c64/</link>
+    <guid isPermaLink="false">2026-12-12-ru-rush64013280columns</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 -0300</pubDate>
+    <description>mode 80 le da a la Commodore 64 sola 80 columnas dibujadas por software, y rc, less, man, los editores y sidplay también las usan. RUSH ahora va en su cartucho EasyFlash, con su carpeta en un SD2IEC, la Ultimate o VICE. Nuevo: la Guía de referencia del programador y su kit, para escribir tus propios comandos.</description>
+  </item>
   <item>
     <title>RUSH: Las guías de RUSH 64.</title>
     <link>https://ripworx.dev/rush/c64/#guias</link>
