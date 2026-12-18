@@ -330,3 +330,10 @@ body.wm img.pantalla, body.ka img.pantalla { width: 100%; image-rendering: pixel
 .guia h3 { margin: 14px 0 4px; }
 .guia .botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 @media (max-width: 619px) { .guia { flex-basis: 100%; } }
+
+/* Roco, la mascota de RUSH (uso limitado: solo en la página de RUSH 64, Carlos 18/12) */
+body.ru .roco { float: right; width: 170px; margin: 0 0 .6rem 1.2rem; text-align: center; }
+body.ru .roco img { width: 100%; height: auto; display: block; filter: drop-shadow(0 4px 8px rgba(0,0,0,.35)); }
+body.ru .roco figcaption { font-size: .78rem; line-height: 1.3; opacity: .85; margin-top: .3rem; }
+body.ru .recuadro:has(> .roco)::after { content: ""; display: block; clear: both; }
+@media (max-width: 560px) { body.ru .roco { width: 115px; margin-left: .8rem; } }

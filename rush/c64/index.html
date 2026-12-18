@@ -6,12 +6,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RUSH 64 · RIPworx</title>
-<meta name="description" content="RUSH 64, a Unix-style shell for the Commodore 64: commands, pipes, aliases, color themes, the rc file manager, the red editor, man pages and a tutorial, in 40 or 80 columns. On EasyFlash cartridge, with SD2IEC, Ultimate or the VICE emulator. Free download, beta.">
+<meta name="description" content="RUSH 64, a Unix-style shell for the Commodore 64: commands, pipes, aliases, color themes, the rc file manager, the red editor, a desktop with mouse, accents, man pages and a tutorial, in 40 or 80 columns, also in a C128. On EasyFlash cartridge, with SD2IEC, Ultimate or the VICE emulator. Free download, beta.">
 <meta property="og:title" content="RUSH 64">
 <meta property="og:description" content="A Unix-style shell for the Commodore 64.">
 <link rel="icon" href="../../img/icono-rw.png">
 <link rel="apple-touch-icon" href="../../img/icono-rw.png">
-<link rel="stylesheet" href="../../estilo.css?v=17">
+<link rel="stylesheet" href="../../estilo.css?v=18">
 <script src="../../idioma.js"></script>
 </head>
 <body class="ru">
@@ -21,7 +21,7 @@
   <button class="idioma" type="button"><span lang="en">Español</span><span lang="es">English</span></button>
   <h1 class="oculto">RUSH 64</h1>
   <img class="logo-rush" src="../img/rush-logo.svg" width="3520" height="546" alt="RUSH">
-  <p class="subtitulo"><span lang="en">a Unix-style shell for the Commodore 64 · version 0.13.2 (beta)</span><span lang="es">un shell estilo Unix para la Commodore 64 · versión 0.13.2 (beta)</span></p>
+  <p class="subtitulo"><span lang="en">a Unix-style shell for the Commodore 64 · version 0.15.1 (beta)</span><span lang="es">un shell estilo Unix para la Commodore 64 · versión 0.15.1 (beta)</span></p>
   <video class="tapa-video" autoplay muted loop playsinline poster="img/tapa-poster.png" width="768" height="544">
     <source src="img/tapa.webm" type="video/webm">
     <source src="img/tapa.mp4" type="video/mp4">
@@ -37,6 +37,7 @@
 
 <section class="recuadro">
   <h2><span lang="en">YOUR COMMODORE, THE UNIX WAY</span><span lang="es">TU COMMODORE, AL ESTILO UNIX</span></h2>
+  <figure class="roco"><img src="img/roco.webp" width="480" height="451" alt=""><figcaption><span lang="en">Roco, the RUSH mascot, a <i>tatú carreta</i> (giant armadillo of Paraguay)</span><span lang="es">Roco, la mascota de RUSH, un tatú carreta</span></figcaption></figure>
   <p lang="en">RUSH 64 turns the Commodore 64 into a command environment in the style of Unix. It
   works on top of the DOS of your drives, without replacing it: your disks stay as they are. Drives
   are paths (<code>/8</code>, <code>/9</code>...), and where the drive allows it, so are folders and
@@ -54,9 +55,12 @@
   <ul lang="en">
     <li><b>Commands</b>: <code>ls</code>, <code>cd</code>, <code>cp</code>, <code>mv</code>, <code>rm</code>, <code>mkdir</code>, <code>cat</code>, <code>less</code>, <code>echo</code>, <code>df</code>, <code>free</code>, <code>uname</code>...</li>
     <li><b>Unix tools</b>: <code>grep</code>, <code>sort</code>, <code>head</code>, <code>tail</code>, <code>wc</code>, <code>uniq</code>, <code>cmp</code>, <code>find</code>, <code>tree</code>, <code>du</code>, <code>which</code>, <code>file</code>, <code>touch</code>, <code>seq</code> and more to chain with pipes, and <code>mkfs</code>, <code>fsck</code>, <code>label</code> for your disks</li>
-    <li><b>The shell</b>: pipes (<code>|</code>), redirection (<code>&gt;</code>, <code>&gt;&gt;</code>, <code>&lt;</code>, <code>/dev/null</code>), aliases, variables, <code>PATH</code>, your own prompt with <code>PS1</code>, history and completion, a <code>.rushrc</code> that runs at startup, and scripts with <code>#!</code></li>
+    <li><b>The shell</b>: pipes (<code>|</code>), redirection (<code>&gt;</code>, <code>&gt;&gt;</code>, <code>&lt;</code>, <code>/dev/null</code>), aliases, variables, <code>PATH</code>, seven prompt styles (<code>prompt -l</code>) or your own with <code>PS1</code>, history (<code>history</code>, <code>!!</code>) and completion, a <code>.rushrc</code> that runs at startup, and scripts with <code>#!</code></li>
     <li><b>rc</b>, a file manager in the style of Midnight Commander: two panels, copy and move whole folders, a viewer with hex mode, menus and color themes</li>
     <li><b>Four editors</b>: red (like the DOS EDIT, with menus), atto (like nano), rvi (like vi) and rove (like emacs)</li>
+    <li><b>RUSH Desktop</b>: <code>desktop</code> opens a desktop with windows, menus and icons, in 40 or 80 columns, with a 1351 mouse or a joystick: a file manager to open, copy, move and rename</li>
+    <li><b>Accents and ñ</b> everywhere (á é í ó ú ü ñ ¿ ¡), typed with the £ key, and <code>conv</code> to bring your PC texts</li>
+    <li><b>In a Commodore 128</b>, in 64 mode with the cartridge: <code>mode 80</code> uses the 80-column screen (the VDC) at 2 MHz, and the extra keys work</li>
     <li><b>Help</b>: <code>help</code> and <code>man</code> pages for every command, <code>tutor</code> for beginners, and <a href="#guias">five guides in PDF</a>: the User's Guide, Rush Commander, the text editors, SID music and the Programmer's Reference Guide</li>
     <li><b>sidplay</b>, to listen to SID music, with the songs of Pothole Rush and Creepin' Crates</li>
     <li><b>80 columns</b> with <code>mode 80</code>, drawn by software on the plain Commodore 64: the shell, rc, less, man, the editors and sidplay use the whole width, and <code>mode 40</code> takes you back</li>
@@ -65,24 +69,31 @@
   <ul lang="es">
     <li><b>Comandos</b>: <code>ls</code>, <code>cd</code>, <code>cp</code>, <code>mv</code>, <code>rm</code>, <code>mkdir</code>, <code>cat</code>, <code>less</code>, <code>echo</code>, <code>df</code>, <code>free</code>, <code>uname</code>...</li>
     <li><b>Herramientas de Unix</b>: <code>grep</code>, <code>sort</code>, <code>head</code>, <code>tail</code>, <code>wc</code>, <code>uniq</code>, <code>cmp</code>, <code>find</code>, <code>tree</code>, <code>du</code>, <code>which</code>, <code>file</code>, <code>touch</code>, <code>seq</code> y más para encadenar con tuberías, y <code>mkfs</code>, <code>fsck</code>, <code>label</code> para tus discos</li>
-    <li><b>El shell</b>: tuberías (<code>|</code>), redirección (<code>&gt;</code>, <code>&gt;&gt;</code>, <code>&lt;</code>, <code>/dev/null</code>), alias, variables, <code>PATH</code>, tu propio prompt con <code>PS1</code>, historial y autocompletar, un <code>.rushrc</code> que se ejecuta al arrancar, y scripts con <code>#!</code></li>
+    <li><b>El shell</b>: tuberías (<code>|</code>), redirección (<code>&gt;</code>, <code>&gt;&gt;</code>, <code>&lt;</code>, <code>/dev/null</code>), alias, variables, <code>PATH</code>, siete estilos de prompt (<code>prompt -l</code>) o el tuyo con <code>PS1</code>, historial (<code>history</code>, <code>!!</code>) y autocompletar, un <code>.rushrc</code> que se ejecuta al arrancar, y scripts con <code>#!</code></li>
     <li><b>rc</b>, un administrador de archivos al estilo de Midnight Commander: dos paneles, copiar y mover carpetas enteras, un visor con modo hexadecimal, menús y temas de colores</li>
     <li><b>Cuatro editores</b>: red (como el EDIT del DOS, con menús), atto (como nano), rvi (como vi) y rove (como emacs)</li>
+    <li><b>RUSH Desktop</b>: <code>desktop</code> abre un escritorio con ventanas, menús e íconos, en 40 u 80 columnas, con un mouse 1351 o un joystick: un administrador de archivos para abrir, copiar, mover y renombrar</li>
+    <li><b>Acentos y ñ</b> en todo RUSH (á é í ó ú ü ñ ¿ ¡), con la tecla £, y <code>conv</code> para traer tus textos de la PC</li>
+    <li><b>En una Commodore 128</b>, en modo 64 con el cartucho: <code>mode 80</code> usa la pantalla de 80 columnas (el VDC) a 2 MHz, y andan las teclas de más</li>
     <li><b>Ayuda</b>: <code>help</code> y páginas de <code>man</code> para cada comando, <code>tutor</code> para empezar, y <a href="#guias">cinco guías en PDF</a>: la Guía del usuario, Rush Commander, los editores de textos, la música del SID y la Guía de referencia del programador</li>
     <li><b>sidplay</b>, para escuchar música del SID, con los temas de Pothole Rush y Creepin' Crates</li>
     <li><b>80 columnas</b> con <code>mode 80</code>, dibujadas por software en la Commodore 64 sola: el shell, rc, less, man, los editores y sidplay usan todo el ancho, y <code>mode 40</code> vuelve</li>
     <li><b>Diez temas de colores</b> y los tuyos propios, en español o en inglés (<code>LANG</code>), con comandos cortos para cambiar el aspecto (<code>theme</code>, <code>border</code>, <code>paper</code>, <code>ink</code>, <code>cursor</code>) y <code>rushfetch</code> para lucirlo</li>
   </ul>
   <div class="galeria">
+    <figure><img class="pantalla" lang="en" src="img/en-arranque.png" width="768" height="544" loading="lazy" alt="RUSH at startup, with the welcome message"><img class="pantalla" lang="es" src="img/es-arranque.png" width="768" height="544" loading="lazy" alt="RUSH al arrancar, con el mensaje de bienvenida"><figcaption><span lang="en">The welcome</span><span lang="es">La bienvenida</span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-prompt.png" width="768" height="544" loading="lazy" alt="The RUSH prompt with ls -l"><img class="pantalla" lang="es" src="img/es-prompt.png" width="768" height="544" loading="lazy" alt="El prompt de RUSH con ls -l"><figcaption><span lang="en">The prompt and <code>ls -l</code></span><span lang="es">El prompt y <code>ls -l</code></span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-tuberias.png" width="768" height="544" loading="lazy" alt="Redirection and a pipe with grep"><img class="pantalla" lang="es" src="img/es-tuberias.png" width="768" height="544" loading="lazy" alt="Redirección y una tubería con grep"><figcaption><span lang="en">Pipes</span><span lang="es">Tuberías</span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-rc.png" width="768" height="544" loading="lazy" alt="rc with its two panels"><img class="pantalla" lang="es" src="img/es-rc.png" width="768" height="544" loading="lazy" alt="rc con sus dos paneles"><figcaption><span lang="en">rc, the file manager</span><span lang="es">rc, el administrador de archivos</span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-red.png" width="768" height="544" loading="lazy" alt="The red editor with the readme"><img class="pantalla" lang="es" src="img/es-red.png" width="768" height="544" loading="lazy" alt="El editor red con el readme"><figcaption><span lang="en">red, the editor</span><span lang="es">red, el editor</span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-man.png" width="768" height="544" loading="lazy" alt="The manual page of ls"><img class="pantalla" lang="es" src="img/es-man.png" width="768" height="544" loading="lazy" alt="La página del manual de ls"><figcaption><span lang="en"><code>man</code> and <code>less</code></span><span lang="es"><code>man</code> y <code>less</code></span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-temas.png" width="768" height="544" loading="lazy" alt="The amber theme and rushfetch"><img class="pantalla" lang="es" src="img/es-temas.png" width="768" height="544" loading="lazy" alt="El tema ámbar y rushfetch"><figcaption><span lang="en">Color themes</span><span lang="es">Temas de colores</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-prompts.png" width="768" height="544" loading="lazy" alt="The seven prompt styles of prompt -l"><img class="pantalla" lang="es" src="img/es-prompts.png" width="768" height="544" loading="lazy" alt="Los siete estilos de prompt -l"><figcaption><span lang="en">Prompt styles</span><span lang="es">Estilos de prompt</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-acentos.png" width="768" height="544" loading="lazy" alt="Accents and ñ typed with the £ key"><img class="pantalla" lang="es" src="img/es-acentos.png" width="768" height="544" loading="lazy" alt="Acentos y ñ escritos con la tecla £"><figcaption><span lang="en">Accents and <code>locale</code></span><span lang="es">Acentos y <code>locale</code></span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-sidplay.png" width="768" height="544" loading="lazy" alt="sidplay playing the Pothole Rush music"><img class="pantalla" lang="es" src="img/es-sidplay.png" width="768" height="544" loading="lazy" alt="sidplay tocando la música de Pothole Rush"><figcaption><span lang="en">sidplay, SID music</span><span lang="es">sidplay, la música del SID</span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-ochenta.png" width="768" height="544" loading="lazy" alt="RUSH in 80 columns, listing the manual pages"><img class="pantalla" lang="es" src="img/es-ochenta.png" width="768" height="544" loading="lazy" alt="RUSH en 80 columnas, con la lista de las páginas del manual"><figcaption><span lang="en">80 columns</span><span lang="es">80 columnas</span></figcaption></figure>
-    <figure><img class="pantalla" lang="en" src="img/en-rc80.png" width="768" height="544" loading="lazy" alt="rc in 80 columns"><img class="pantalla" lang="es" src="img/es-rc80.png" width="768" height="544" loading="lazy" alt="rc en 80 columnas"><figcaption><span lang="en">rc in 80 columns</span><span lang="es">rc en 80 columnas</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-escritorio80.png" width="768" height="544" loading="lazy" alt="RUSH Desktop in 80 columns, with two windows"><img class="pantalla" lang="es" src="img/es-escritorio80.png" width="768" height="544" loading="lazy" alt="RUSH Desktop en 80 columnas, con dos ventanas"><figcaption><span lang="en">RUSH Desktop</span><span lang="es">RUSH Desktop</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-c128.png" width="856" height="576" loading="lazy" alt="RUSH 64 in a C128, in 80 columns on the VDC"><img class="pantalla" lang="es" src="img/es-c128.png" width="856" height="576" loading="lazy" alt="RUSH 64 en una C128, en 80 columnas en el VDC"><figcaption><span lang="en">In a C128 (VDC)</span><span lang="es">En una C128 (VDC)</span></figcaption></figure>
   </div>
 </section>
 
@@ -111,9 +122,15 @@
             <span lang="es">En la unidad 8: un SD2IEC, la Ultimate (Software IEC) o el disco virtual de VICE. Carpetas de verdad, como Unix: <code>/bin</code>, <code>/etc</code>, <code>/home</code>, <code>/usr/man</code> y <code>/tmp</code>.</span></td></tr>
     </tbody>
   </table>
+  <p class="nota" lang="en">Optional: a <b>1351 mouse</b> in port 1 or a <b>joystick</b> in port 2 for
+  the desktop (everything also works with the keyboard), and a <b>Commodore 128</b>: with the
+  cartridge it starts in 64 mode, and <code>mode 80</code> uses its 80-column screen.</p>
   <p class="nota" lang="en">Your disk drives (1541, 1571, 1581) work too, as extra drives to read and
   save your disks. RUSH also runs with a single disk drive, without <code>man</code> or the tutorial.
   Since version 0.12.0 there are no disk images: the cartridge is required.</p>
+  <p class="nota" lang="es">Opcional: un <b>mouse 1351</b> en el puerto 1 o un <b>joystick</b> en el 2
+  para el escritorio (todo se puede hacer también con el teclado), y una <b>Commodore 128</b>: con
+  el cartucho arranca en modo 64, y <code>mode 80</code> usa su pantalla de 80 columnas.</p>
   <p class="nota" lang="es">Tus disqueteras (1541, 1571, 1581) también andan, como unidades de más
   para leer y guardar tus discos. RUSH funciona también con una disquetera sola, sin <code>man</code>
   ni el tutor. Desde la versión 0.12.0 no hay imágenes de disco: el cartucho es obligatorio.</p>
@@ -123,8 +140,8 @@
   <h2><span lang="en">DOWNLOAD</span><span lang="es">DESCARGA</span></h2>
   <div class="descarga">
   <div class="zip">
-    <a class="boton" href="../../descargas/RUSH-C64-0.13.2.zip" download><span lang="en">Download the ZIP</span><span lang="es">Descargar el ZIP</span></a>
-    <p><span lang="en">Version 0.13.2, cartridge and folder in one zip · 5.7 MB</span><span lang="es">Versión 0.13.2, cartucho y carpeta en un zip · 5,7 MB</span></p>
+    <a class="boton" href="../../descargas/RUSH-C64-0.15.1.zip" download><span lang="en">Download the ZIP</span><span lang="es">Descargar el ZIP</span></a>
+    <p><span lang="en">Version 0.15.1, cartridge and folder in one zip · 6.4 MB</span><span lang="es">Versión 0.15.1, cartucho y carpeta en un zip · 6,4 MB</span></p>
   </div>
   <div>
     <h3 lang="en">What's inside</h3><h3 lang="es">Qué trae</h3>
@@ -140,6 +157,7 @@
       <li><b>Ultimate</b> (U2+, U64, C64 Ultimate): the <code>rush64</code> folder on the USB stick or the card, with the Software IEC drive on 8; pick <code>rush64.crt</code> in the menu and <i>Run cart</i>.</li>
       <li><b>Kung Fu Flash</b>: <code>rush64.crt</code> on its SD card, and the folder on an SD2IEC.</li>
       <li><b>EasyFlash 3</b>: write <code>rush64.crt</code> to a free slot with EasyProg, and the folder on an SD2IEC.</li>
+      <li><b>Commodore 128</b>: any of the above; with the cartridge the C128 starts in 64 mode. In VICE, <code>x128</code> with the same options.</li>
     </ul>
     <p lang="en">To leave for BASIC: <code>exit</code>. To come back: <code>SYS 57088</code>.</p>
     <ul lang="es">
@@ -147,6 +165,7 @@
       <li><b>Ultimate</b> (U2+, U64, C64 Ultimate): la carpeta <code>rush64</code> en el pendrive o la tarjeta, con la unidad Software IEC en la 8; elige <code>rush64.crt</code> en el menú y <i>Run cart</i>.</li>
       <li><b>Kung Fu Flash</b>: <code>rush64.crt</code> en su tarjeta SD, y la carpeta en un SD2IEC.</li>
       <li><b>EasyFlash 3</b>: graba <code>rush64.crt</code> en un lugar libre con EasyProg, y la carpeta en un SD2IEC.</li>
+      <li><b>Commodore 128</b>: cualquiera de las anteriores; con el cartucho la C128 arranca en modo 64. En VICE, <code>x128</code> con las mismas opciones.</li>
     </ul>
     <p lang="es">Para salir a BASIC: <code>exit</code>. Para volver: <code>SYS 57088</code>.</p>
     <h3 lang="en">Share it</h3><h3 lang="es">Compártelo</h3>
@@ -159,7 +178,7 @@
   </div>
   </div>
 
-  <p class="sumas"><span lang="en">Checksums: <a href="../../descargas/RUSH-C64-0.13.2-SHA256SUMS.txt">SHA256SUMS</a></span><span lang="es">Sumas de verificación: <a href="../../descargas/RUSH-C64-0.13.2-SHA256SUMS.txt">SHA256SUMS</a></span></p>
+  <p class="sumas"><span lang="en">Checksums: <a href="../../descargas/RUSH-C64-0.15.1-SHA256SUMS.txt">SHA256SUMS</a></span><span lang="es">Sumas de verificación: <a href="../../descargas/RUSH-C64-0.15.1-SHA256SUMS.txt">SHA256SUMS</a></span></p>
 </section>
 <section class="recuadro" id="guias">
   <h2><span lang="en">GUIDES</span><span lang="es">GUÍAS</span></h2>
@@ -174,37 +193,37 @@
       <img lang="en" src="img/guia-user-en.webp" width="480" height="709" loading="lazy" alt="Cover of User's Guide"><img lang="es" src="img/guia-user-es.webp" width="480" height="709" loading="lazy" alt="Tapa de Guía del usuario">
       <h3><span lang="en">User's Guide</span><span lang="es">Guía del usuario</span></h3>
       <p><span lang="en">The shell, step by step: commands, files, pipes, color themes and your own prompt.</span><span lang="es">El shell, paso a paso: comandos, archivos, tuberías, temas de colores y tu propio prompt.</span></p>
-      <p class="botones" lang="en"><a class="boton" href="../../descargas/rush64-user-guide-en-0.13.2.pdf">English · 69 pages</a> <a class="boton" href="../../descargas/rush64-user-guide-es-0.13.2.pdf">Spanish · 70 pages</a></p>
-      <p class="botones" lang="es"><a class="boton" href="../../descargas/rush64-user-guide-es-0.13.2.pdf">Español · 70 págs.</a> <a class="boton" href="../../descargas/rush64-user-guide-en-0.13.2.pdf">Inglés · 69 págs.</a></p>
+      <p class="botones" lang="en"><a class="boton" href="../../descargas/rush64-user-guide-en-0.15.1.pdf">English · 88 pages</a> <a class="boton" href="../../descargas/rush64-user-guide-es-0.15.1.pdf">Spanish · 89 pages</a></p>
+      <p class="botones" lang="es"><a class="boton" href="../../descargas/rush64-user-guide-es-0.15.1.pdf">Español · 89 págs.</a> <a class="boton" href="../../descargas/rush64-user-guide-en-0.15.1.pdf">Inglés · 88 págs.</a></p>
     </div>
     <div class="guia">
       <img lang="en" src="img/guia-rc-en.webp" width="480" height="709" loading="lazy" alt="Cover of Rush Commander"><img lang="es" src="img/guia-rc-es.webp" width="480" height="709" loading="lazy" alt="Tapa de Rush Commander">
       <h3><span lang="en">Rush Commander</span><span lang="es">Rush Commander</span></h3>
       <p><span lang="en">rc, mc and less: two panels to copy, move and look at your files.</span><span lang="es">rc, mc y less: dos paneles para copiar, mover y mirar tus archivos.</span></p>
-      <p class="botones" lang="en"><a class="boton" href="../../descargas/rush64-rc-guide-en-0.13.2.pdf">English · 44 pages</a> <a class="boton" href="../../descargas/rush64-rc-guide-es-0.13.2.pdf">Spanish · 44 pages</a></p>
-      <p class="botones" lang="es"><a class="boton" href="../../descargas/rush64-rc-guide-es-0.13.2.pdf">Español · 44 págs.</a> <a class="boton" href="../../descargas/rush64-rc-guide-en-0.13.2.pdf">Inglés · 44 págs.</a></p>
+      <p class="botones" lang="en"><a class="boton" href="../../descargas/rush64-rc-guide-en-0.15.1.pdf">English · 44 pages</a> <a class="boton" href="../../descargas/rush64-rc-guide-es-0.15.1.pdf">Spanish · 44 pages</a></p>
+      <p class="botones" lang="es"><a class="boton" href="../../descargas/rush64-rc-guide-es-0.15.1.pdf">Español · 44 págs.</a> <a class="boton" href="../../descargas/rush64-rc-guide-en-0.15.1.pdf">Inglés · 44 págs.</a></p>
     </div>
     <div class="guia">
       <img lang="en" src="img/guia-editors-en.webp" width="480" height="709" loading="lazy" alt="Cover of The text editors"><img lang="es" src="img/guia-editors-es.webp" width="480" height="709" loading="lazy" alt="Tapa de Los editores de textos">
       <h3><span lang="en">The text editors</span><span lang="es">Los editores de textos</span></h3>
       <p><span lang="en">red, atto, rvi and rove: four ways to write, from the DOS EDIT to vi and emacs.</span><span lang="es">red, atto, rvi y rove: cuatro maneras de escribir, del EDIT del DOS a vi y emacs.</span></p>
-      <p class="botones" lang="en"><a class="boton" href="../../descargas/rush64-editors-guide-en-0.13.2.pdf">English · 40 pages</a> <a class="boton" href="../../descargas/rush64-editors-guide-es-0.13.2.pdf">Spanish · 41 pages</a></p>
-      <p class="botones" lang="es"><a class="boton" href="../../descargas/rush64-editors-guide-es-0.13.2.pdf">Español · 41 págs.</a> <a class="boton" href="../../descargas/rush64-editors-guide-en-0.13.2.pdf">Inglés · 40 págs.</a></p>
+      <p class="botones" lang="en"><a class="boton" href="../../descargas/rush64-editors-guide-en-0.15.1.pdf">English · 41 pages</a> <a class="boton" href="../../descargas/rush64-editors-guide-es-0.15.1.pdf">Spanish · 42 pages</a></p>
+      <p class="botones" lang="es"><a class="boton" href="../../descargas/rush64-editors-guide-es-0.15.1.pdf">Español · 42 págs.</a> <a class="boton" href="../../descargas/rush64-editors-guide-en-0.15.1.pdf">Inglés · 41 págs.</a></p>
     </div>
     <div class="guia">
       <img lang="en" src="img/guia-sidplay-en.webp" width="480" height="709" loading="lazy" alt="Cover of SID music"><img lang="es" src="img/guia-sidplay-es.webp" width="480" height="709" loading="lazy" alt="Tapa de La música del SID">
       <h3><span lang="en">SID music</span><span lang="es">La música del SID</span></h3>
       <p><span lang="en">sidplay and the SID chip: how it sounds, the RIPworx music and playlists.</span><span lang="es">sidplay y el chip SID: cómo suena, la música de RIPworx y las listas.</span></p>
-      <p class="botones" lang="en"><a class="boton" href="../../descargas/rush64-sidplay-guide-en-0.13.2.pdf">English · 27 pages</a> <a class="boton" href="../../descargas/rush64-sidplay-guide-es-0.13.2.pdf">Spanish · 27 pages</a></p>
-      <p class="botones" lang="es"><a class="boton" href="../../descargas/rush64-sidplay-guide-es-0.13.2.pdf">Español · 27 págs.</a> <a class="boton" href="../../descargas/rush64-sidplay-guide-en-0.13.2.pdf">Inglés · 27 págs.</a></p>
+      <p class="botones" lang="en"><a class="boton" href="../../descargas/rush64-sidplay-guide-en-0.15.1.pdf">English · 27 pages</a> <a class="boton" href="../../descargas/rush64-sidplay-guide-es-0.15.1.pdf">Spanish · 27 pages</a></p>
+      <p class="botones" lang="es"><a class="boton" href="../../descargas/rush64-sidplay-guide-es-0.15.1.pdf">Español · 27 págs.</a> <a class="boton" href="../../descargas/rush64-sidplay-guide-en-0.15.1.pdf">Inglés · 27 págs.</a></p>
     </div>
     <div class="guia">
       <img lang="en" src="img/guia-programmers-en.webp" width="480" height="709" loading="lazy" alt="Cover of Programmer's Reference Guide"><img lang="es" src="img/guia-programmers-es.webp" width="480" height="709" loading="lazy" alt="Tapa de Guía de referencia del programador">
       <h3><span lang="en">Programmer's Reference Guide</span><span lang="es">Guía de referencia del programador</span></h3>
       <p><span lang="en">Write your own RUSH commands in 6502 assembly: the API, the memory map and worked examples.</span><span lang="es">Escribe tus propios comandos de RUSH en ensamblador del 6502: la API, el mapa de memoria y ejemplos resueltos.</span></p>
-      <p class="botones" lang="en"><a class="boton" href="../../descargas/rush64-programmers-guide-en-0.13.2.pdf">English · 132 pages</a> <a class="boton" href="../../descargas/rush64-programmers-guide-es-0.13.2.pdf">Spanish · 133 pages</a></p>
-      <p class="botones" lang="es"><a class="boton" href="../../descargas/rush64-programmers-guide-es-0.13.2.pdf">Español · 133 págs.</a> <a class="boton" href="../../descargas/rush64-programmers-guide-en-0.13.2.pdf">Inglés · 132 págs.</a></p>
-      <p class="botones"><a class="boton" href="../../descargas/rush64-sdk-0.13.2.zip" download><span lang="en">Programmer's kit · 28 KB</span><span lang="es">Kit del programador · 28 KB</span></a></p>
+      <p class="botones" lang="en"><a class="boton" href="../../descargas/rush64-programmers-guide-en-0.15.1.pdf">English · 139 pages</a> <a class="boton" href="../../descargas/rush64-programmers-guide-es-0.15.1.pdf">Spanish · 140 pages</a></p>
+      <p class="botones" lang="es"><a class="boton" href="../../descargas/rush64-programmers-guide-es-0.15.1.pdf">Español · 140 págs.</a> <a class="boton" href="../../descargas/rush64-programmers-guide-en-0.15.1.pdf">Inglés · 139 págs.</a></p>
+      <p class="botones"><a class="boton" href="../../descargas/rush64-sdk-0.15.1.zip" download><span lang="en">Programmer's kit · 29 KB</span><span lang="es">Kit del programador · 29 KB</span></a></p>
       <p class="nota"><span lang="en">The kit has the include files for the API and its texts, the tool for manual pages, the linker settings and the examples of the guide (MIT license).</span><span lang="es">El kit trae los archivos de inclusión de la API y sus textos, la herramienta para las páginas del manual, la configuración del enlazador y los ejemplos de la guía (licencia MIT).</span></p>
     </div>
   </div>
@@ -233,8 +252,8 @@
   <p lang="es">Hecho en Asunción, Paraguay, en 2026.</p>
   <p lang="en">Visit <a href="https://www.youtube.com/@retroinfopy">Retro Informática Paraguay</a> on YouTube.</p>
   <p lang="es">Visita <a href="https://www.youtube.com/@retroinfopy">Retro Informática Paraguay</a> en YouTube.</p>
-  <p lang="en">© 2026 RIPworx. RUSH 64: CC BY-NC-ND 4.0. Commodore 64 and Commodore are trademarks of their respective owners. Unix is a registered trademark of The Open Group. The optional 80-column font (<code>setfont idun</code>) is from the Idun Cartridge project, © 2023 Brian Holdsworth, MIT license.</p>
-  <p lang="es">© 2026 RIPworx. RUSH 64: CC BY-NC-ND 4.0. Commodore 64 y Commodore son marcas registradas de sus respectivos dueños. Unix es una marca registrada de The Open Group. La letra opcional de 80 columnas (<code>setfont idun</code>) es del proyecto Idun Cartridge, © 2023 Brian Holdsworth, licencia MIT.</p>
+  <p lang="en">© 2026 RIPworx. RUSH 64: CC BY-NC-ND 4.0. Commodore 64 and Commodore are trademarks of their respective owners. Unix is a registered trademark of The Open Group. The optional 80-column font (<code>setterm -font idun</code>) is from the Idun Cartridge project, © 2023 Brian Holdsworth, MIT license.</p>
+  <p lang="es">© 2026 RIPworx. RUSH 64: CC BY-NC-ND 4.0. Commodore 64 y Commodore son marcas registradas de sus respectivos dueños. Unix es una marca registrada de The Open Group. La letra opcional de 80 columnas (<code>setterm -font idun</code>) es del proyecto Idun Cartridge, © 2023 Brian Holdsworth, licencia MIT.</p>
 </footer>
 
 </body>

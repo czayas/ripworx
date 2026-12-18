@@ -6,7 +6,14 @@
   <atom:link href="https://ripworx.dev/noticias.xml" rel="self" type="application/rss+xml"/>
   <description>Software para computadoras retro. Hecho en Asunción, Paraguay.</description>
   <language>es</language>
-  <lastBuildDate>Sat, 12 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <item>
+    <title>RUSH 64 0.15.1: escritorio, acentos y la C128.</title>
+    <link>https://ripworx.dev/rush/c64/</link>
+    <guid isPermaLink="false">2026-12-18-ru-rush640151adesktopaccentsandthec128</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 -0300</pubDate>
+    <description>RUSH Desktop trae ventanas, menús e íconos, con un mouse 1351 o un joystick. Los acentos y la ñ andan en todo RUSH, con la tecla £. En una Commodore 128, mode 80 usa su pantalla de 80 columnas a 2 MHz. Además, siete estilos de prompt, una bienvenida nueva y todas las guías al día. Y te presentamos a Roco, la mascota de RUSH.</description>
+  </item>
   <item>
     <title>RUSH 64 0.13.2: 80 columnas.</title>
     <link>https://ripworx.dev/rush/c64/</link>
