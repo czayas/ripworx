@@ -1,6 +1,9 @@
 {
   "_LEEME": "Las novedades del sitio, de la más nueva a la más vieja. Después de cambiar este archivo: python3 herramientas/noticias.py (escribe la sección del inicio, noticias/index.html, noticias.xml y news.xml). producto: pr (Pothole Rush), jj (Jumping Jim), cc (Creepin' Crates), ru (RUSH), dm (Demos) o rw (RIPworx). enlace: a dónde lleva la noticia, relativo a la raíz del sitio.",
   "noticias": [
+    {"fecha": "2026-12-18", "producto": "ru", "enlace": "rush/c64/#guias",
+     "es": {"titulo": "Dos guías nuevas de RUSH 64.", "texto": "La Guía de inicio rápido, de 16 páginas, te lleva de cero a tus primeros comandos. RUSH para apurados junta en 9 páginas, para el teléfono, lo mejor de RUSH. Las dos, con Roco."},
+     "en": {"titulo": "Two new RUSH 64 guides.", "texto": "The Quick Start Guide takes you from zero to your first commands in 16 pages. RUSH in a rush puts the best of RUSH in 9 pages, made for your phone. Both with Roco."}},
     {"fecha": "2026-12-18", "producto": "ru", "enlace": "rush/c64/",
      "es": {"titulo": "RUSH 64 0.15.1: escritorio, acentos y la C128.", "texto": "RUSH Desktop trae ventanas, menús e íconos, con un mouse 1351 o un joystick. Los acentos y la ñ andan en todo RUSH, con la tecla £. En una Commodore 128, mode 80 usa su pantalla de 80 columnas a 2 MHz. Además, siete estilos de prompt, una bienvenida nueva y todas las guías al día. Y te presentamos a Roco, la mascota de RUSH."},
      "en": {"titulo": "RUSH 64 0.15.1: a desktop, accents and the C128.", "texto": "RUSH Desktop brings windows, menus and icons, with a 1351 mouse or a joystick. Accents and ñ work all over RUSH, typed with the £ key. In a Commodore 128, mode 80 uses its 80-column screen at 2 MHz. Plus seven prompt styles, a new welcome and every guide up to date. And meet Roco, the RUSH mascot."}},
