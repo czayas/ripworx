@@ -91,7 +91,7 @@ de 16 MB) o `-georam -georamsize 4096` (una GeoRAM de 4 MB).
 
 Desde los menús de VICE es lo mismo: en *Settings → Peripheral devices → Drive* elige la 1571 para
 la unidad 8, inserta el disco con *File → Attach disk image → Drive 8*, y reinicia la máquina
-con *Machine → Reset → Hard*.
+desde el menú *Machine → Reset*.
 
 ## La pantalla de arranque {#pantalla-arranque}
 

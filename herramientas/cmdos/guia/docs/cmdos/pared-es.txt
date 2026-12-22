@@ -1,11 +1,11 @@
 CMD-OS (Command-OS)
-VDC: 80 columns, 16 KB VRAM. CPU: 2 MHz.
+VDC: 80 columnas, 16 KB de VRAM. CPU: 2 MHz.
 A: IEC 8.
-B: no encontrada.
-C: no encontrada.
-D: no encontrada.
-REU detected: 16 MB.
-Escribe HELP o pulsa la tecla HELP para ver la ayuda.
+B: no se encuentra.
+C: no se encuentra.
+D: no se encuentra.
+REU detectada: 16 MB.
+Escriba HELP o pulse la tecla HELP para obtener ayuda.
 CMD-OS A:> ver
 CMD-OS 1.5.0
 Host: Commodore 128
@@ -13,7 +13,7 @@ CPU: MOS 8502 @ 2 MHz
 Video: VDC 80 col. / 16 KiB VRAM
 Active drive: A:
 CMD-OS A:> dir
-Blocks      KiB  Type  Name
+Bloq.       KiB  Tipo  Nombre
   12    (2.98)  PRG  "boot"
   80   (19.84)  PRG  "kernel"
   64   (15.88)  PRG  "shell"
@@ -30,23 +30,23 @@ Blocks      KiB  Type  Name
    5    (1.24)  SEQ  "circuit.bas"
    6    (1.49)  SEQ  "sky-arc.bas"
   40    (9.92)  PRG  "play.cmd"
-608 blocks used (150.81 KiB)
-719 blocks free (178.35 KiB)
+608 bloques utilizados (150.81 KiB)
+719 bloques libres (178.35 KiB)
 CMD-OS A:> format m:
-Format M:? This erases files and sessions. (Y/N)
-M: formatted and mounted.
+Formatear M:? Se borraran archivos y sesiones. (S/N)
+M: formateada y montada.
 CMD-OS A:> copy *.bas m:
-circuit.bas  Copied.
-sky-arc.bas  Copied.
+circuit.bas  Copiado.
+sky-arc.bas  Copiado.
 CMD-OS A:> m:
 Active drive: M: (Expanded Memory)
 CMD-OS M:> dir
-3 KiB used, 16309 KiB free
+3 KiB utilizados, 16309 KiB libres
 CMD-OS M:> a:basic circuit.bas
 CMD-OS M:> play oda
 PLAY - SID / Karaoke (mono)
 Esc or STOP: stop playback
 CMD-OS M:> run list.bat
-Program listing
-Press any key to continue.
+Listado de programas
+Pulse una tecla para continuar.
 CMD-OS M:> exit

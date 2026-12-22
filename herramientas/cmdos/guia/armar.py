@@ -62,7 +62,7 @@ CSS = ('.tapa .chips { position: absolute; top: 59.5mm; left: 0; right: 0; text-
        'code, pre, kbd { font-variant-ligatures: none; font-feature-settings: "calt" 0, "liga" 0; } '
        # las capturas del VDC son anchas (80 columnas): casi todo el ancho de la caja de texto
        'figure.pantalla { width: 96%; } '
-       '.tapa .logo { width: 72mm; }')
+       '.tapa .logo { width: 56mm; }')
 
 
 def txt(x, y, t, tam=8, col=AO, peso=400, anchor='start'):
@@ -82,8 +82,9 @@ def logo_svg():
     x0, y0 = min(xs), min(ys)
     ancho, alto = max(xs) - x0 + 1, max(ys) - y0 + 1
     alto_total = alto + 10
+    # el viewBox en puntos del VDC; el dibujo, el doble de alto (los puntos del VDC son altos)
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {ancho} {alto_total}" '
-         f'width="{ancho * 4}" height="{alto_total * 4}">']
+         f'width="{ancho * 4}" height="{alto_total * 8}" preserveAspectRatio="none">']
     for y in range(y0, y0 + alto):
         x = x0
         while x < x0 + ancho:
@@ -148,7 +149,7 @@ def frente(lang):
     for y, (l, n) in zip(ys, unidades):
         s += unidad(20, y, l, n, memoria=l == 'M:')
     # abajo, sobre el blanco: los comandos de todos los días
-    s.append(txt(26, 500, 'Comandos de todos los días:' if es else 'Everyday commands:', 8.4, AO, 700))
+    s.append(txt(26, 500, 'Los comandos:' if es else 'The commands:', 8.4, AO, 700))
     cmds = (['DIR', 'lista' if es else 'lists'], ['COPY', 'copia' if es else 'copies'],
             ['REN', 'renombra' if es else 'renames'], ['DEL', 'borra' if es else 'deletes'],
             ['EDIT', 'escribe' if es else 'writes'], ['BASIC', 'programa' if es else 'programs'],
@@ -195,8 +196,21 @@ def tapa(lang, t):
     return html
 
 
+def capturas():
+    """las capturas del VDC para el interior: el área de 80 × 25 (640 × 200 puntos, desde (112, 39))
+    con un borde de 8 puntos, y el doble de alto, porque los puntos del VDC son el doble de altos
+    que de anchos. Quedan en build/pagina/img; las originales no se tocan."""
+    destino = os.path.join(SALIDA, 'pagina', 'img')
+    os.makedirs(destino, exist_ok=True)
+    for f in os.listdir(os.path.join(DOCS, 'img')):
+        im = Image.open(os.path.join(DOCS, 'img', f)).convert('RGB').crop((104, 31, 760, 247))
+        im.resize((im.width, im.height * 2), Image.NEAREST).save(os.path.join(destino, f))
+    return os.path.join(SALIDA, 'pagina')
+
+
 def main():
     os.makedirs(SALIDA, exist_ok=True)
+    pagina = capturas()
     open(os.path.join(SALIDA, 'logo.svg'), 'w').write(logo_svg())
     gt.ripworx('#14204f', os.path.join(SALIDA, 'ripworx.png'))
     for lang in (sys.argv[1:] or ['es', 'en']):
@@ -206,7 +220,7 @@ def main():
         open(os.path.join(SALIDA, f'dorso-{lang}.svg'), 'w').write(dorso(True, lang))
         monitor(lang, SALIDA)
         t = TEXTOS[lang]
-        guia.armar(lang, dict(textos=t, md=os.path.join(DOCS, f'guia-{lang}.md'), base=DOCS,
+        guia.armar(lang, dict(textos=t, md=os.path.join(DOCS, f'guia-{lang}.md'), base=pagina,
                               css='file://' + os.path.join(AQUI, 'docs', 'guia', 'estilo.css'),
                               extra_css=CSS, tapa=tapa(lang, t), salida=SALIDA))
 

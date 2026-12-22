@@ -35,6 +35,7 @@ def secuencias(es):
     notas = ('Lista de compras:\r- yerba\r- chipa\r- disquetes 5 1/4\r' if es else
              'Shopping list:\r- coffee\r- bagels\r- 5.25" floppy disks\r')
     return {
+        'cargando': (False, ['W:5', 'f:cargando']),
         'arranque': (False, ['E:60', 's:1', 'f:arranque', 'b:ver\\r', 's:2', 'f:ver',
                              'b:cls\\r', 'b:dir\\r', 'W:3', 's:1', 'f:dir',
                              'b:cls\\r', 'b:mem\\r', 'E:40', 's:1', 'f:mem',

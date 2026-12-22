@@ -337,3 +337,24 @@ body.ru .roco img { width: 100%; height: auto; display: block; filter: drop-shad
 body.ru .roco figcaption { font-size: .78rem; line-height: 1.3; opacity: .85; margin-top: .3rem; }
 body.ru .recuadro:has(> .roco)::after { content: ""; display: block; clear: both; }
 @media (max-width: 560px) { body.ru .roco { width: 115px; margin-left: .8rem; } }
+
+/* Seong Je Pack (sj): verde fósforo, como los monitores de sus juegos */
+body.sj { --caja: #000; --violeta: #1b6b38; }
+body.sj .boton.lleno { background: #6afe6a; color: #062b06; }
+body.sj .titulo-juego { color: #6afe6a; }
+.juego.sj { --caja: #000; border-color: #1b6b38; }
+.juego.sj .juego-titulo { color: #6afe6a; }
+.noticia.sj { --color-producto: #1b6b38; }
+body.sj .tapa-img { width: min(820px, 100%); margin: 8px auto 0; border-radius: 6px; }
+body.sj img.pantalla { width: 100%; image-rendering: pixelated; border-radius: 6px; background: #000; }
+
+/* CMD-OS (co): el cian de su pantalla, sobre negro */
+body.co { --caja: #000; --violeta: #1f6f80; }
+body.co .boton.lleno { background: #70ffff; color: #062a30; }
+body.co .titulo-juego { color: #70ffff; }
+.juego.co { --caja: #000; border-color: #1f6f80; }
+.juego.co .juego-titulo { color: #70ffff; }
+.noticia.co { --color-producto: #1f6f80; }
+body.co .tapa-img { width: min(768px, 100%); margin: 8px auto 0; image-rendering: pixelated; border-radius: 6px; }
+body.co img.pantalla { width: 100%; image-rendering: pixelated; border-radius: 6px; background: #000; }
+.juego.co .tapa-mini img.pantalla-mini { background: #000; image-rendering: pixelated; }
