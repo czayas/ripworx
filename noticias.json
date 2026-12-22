@@ -1,6 +1,12 @@
 {
-  "_LEEME": "Las novedades del sitio, de la más nueva a la más vieja. Después de cambiar este archivo: python3 herramientas/noticias.py (escribe la sección del inicio, noticias/index.html, noticias.xml y news.xml). producto: pr (Pothole Rush), jj (Jumping Jim), cc (Creepin' Crates), ru (RUSH), dm (Demos) o rw (RIPworx). enlace: a dónde lleva la noticia, relativo a la raíz del sitio.",
+  "_LEEME": "Las novedades del sitio, de la más nueva a la más vieja. Después de cambiar este archivo: python3 herramientas/noticias.py (escribe la sección del inicio, noticias/index.html, noticias.xml y news.xml). producto: pr (Pothole Rush), jj (Jumping Jim), cc (Creepin' Crates), ru (RUSH), sj (Seong Je Pack), co (CMD-OS), dm (Demos) o rw (RIPworx). enlace: a dónde lleva la noticia, relativo a la raíz del sitio.",
   "noticias": [
+    {"fecha": "2026-12-22", "producto": "sj", "enlace": "seongje/",
+     "es": {"titulo": "Seong Je Pack: los nueve programas de Seong Je Park para la Commodore 128.", "texto": "Siete juegos de acción, un ajedrez con las partidas de los campeonatos del mundo y un caleidoscopio, casi todos en 80 columnas, con un manual ilustrado. Todos los discos arrancan solos."},
+     "en": {"titulo": "Seong Je Pack: Seong Je Park's nine programs for the Commodore 128.", "texto": "Seven action games, a chess program with the world championship games and a kaleidoscope, most of them in 80 columns, with an illustrated manual. Every disk boots by itself."}},
+    {"fecha": "2026-12-22", "producto": "co", "enlace": "cmdos/",
+     "es": {"titulo": "CMD-OS 1.5.0, de Oscar Flor.", "texto": "Una línea de comandos al estilo del DOS para la Commodore 128 en 80 columnas, con editor de textos, compilador de BASIC, música para el SID y memoria expandida. Con una Guía del usuario de 42 páginas, en español y en inglés."},
+     "en": {"titulo": "CMD-OS 1.5.0, by Oscar Flor.", "texto": "A DOS-style command line for the Commodore 128 in 80 columns, with a text editor, a BASIC compiler, SID music and expanded memory. With a 42-page User's Guide, in English and in Spanish."}},
     {"fecha": "2026-12-18", "producto": "ru", "enlace": "rush/c64/#guias",
      "es": {"titulo": "Dos guías nuevas de RUSH 64.", "texto": "La Guía de inicio rápido, de 16 páginas, te lleva de cero a tus primeros comandos. RUSH para apurados junta en 9 páginas, para el teléfono, lo mejor de RUSH. Las dos, con Roco."},
      "en": {"titulo": "Two new RUSH 64 guides.", "texto": "The Quick Start Guide takes you from zero to your first commands in 16 pages. RUSH in a rush puts the best of RUSH in 9 pages, made for your phone. Both with Roco."}},

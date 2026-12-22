@@ -6,7 +6,21 @@
   <atom:link href="https://ripworx.dev/noticias.xml" rel="self" type="application/rss+xml"/>
   <description>Software para computadoras retro. Hecho en Asunción, Paraguay.</description>
   <language>es</language>
-  <lastBuildDate>Fri, 18 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <item>
+    <title>Seong Je Pack: los nueve programas de Seong Je Park para la Commodore 128.</title>
+    <link>https://ripworx.dev/seongje/</link>
+    <guid isPermaLink="false">2026-12-22-sj-seongjepackseongjeparksnineprogramsforth</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 -0300</pubDate>
+    <description>Siete juegos de acción, un ajedrez con las partidas de los campeonatos del mundo y un caleidoscopio, casi todos en 80 columnas, con un manual ilustrado. Todos los discos arrancan solos.</description>
+  </item>
+  <item>
+    <title>CMD-OS 1.5.0, de Oscar Flor.</title>
+    <link>https://ripworx.dev/cmdos/</link>
+    <guid isPermaLink="false">2026-12-22-co-cmdos150byoscarflor</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 -0300</pubDate>
+    <description>Una línea de comandos al estilo del DOS para la Commodore 128 en 80 columnas, con editor de textos, compilador de BASIC, música para el SID y memoria expandida. Con una Guía del usuario de 42 páginas, en español y en inglés.</description>
+  </item>
   <item>
     <title>RUSH: Dos guías nuevas de RUSH 64.</title>
     <link>https://ripworx.dev/rush/c64/#guias</link>
