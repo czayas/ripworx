@@ -1,0 +1,136 @@
+/*
+ * Estilo del manual (copiado del de Pothole Rush): imita la estética del manual de Grand Prix (Activision, 1982) para la
+ * Atari 2600: fondo blanco, recuadros de borde grueso violeta con el título cortando el borde,
+ * letra tipo Avant Garde (acá TeX Gyre Adventor, libre) y rótulos en cursiva.
+ * El violeta es el de la caja de Pothole Rush (assets/manual/potholerush-box.png).
+ */
+@font-face { font-family: Adventor; src: url(fuentes/texgyreadventor-regular.otf); }
+@font-face { font-family: Adventor; font-weight: bold; src: url(fuentes/texgyreadventor-bold.otf); }
+@font-face { font-family: Adventor; font-style: italic; src: url(fuentes/texgyreadventor-italic.otf); }
+@font-face { font-family: Adventor; font-weight: bold; font-style: italic; src: url(fuentes/texgyreadventor-bolditalic.otf); }
+@font-face { font-family: Raleway; font-weight: 900; src: url(fuentes/raleway-black.otf); }
+@font-face { font-family: HerosCn; font-weight: bold; src: url(fuentes/texgyreheroscn-bold.otf); }
+@font-face { font-family: Termes; src: url(fuentes/texgyretermes-regular.otf); }
+@font-face { font-family: Termes; font-weight: bold; src: url(fuentes/texgyretermes-bold.otf); }
+@font-face { font-family: Termes; font-style: italic; src: url(fuentes/texgyretermes-italic.otf); }
+
+:root {
+  --violeta: #1b6b38;        /* verde fósforo, el de los monitores de los juegos de Seong Je */
+  --tinta: #262626;
+}
+
+@page { size: A4; margin: 16mm 17mm 16mm 17mm; }
+@page tapa { margin: 12mm 17mm 14mm 17mm; }
+
+html { font-family: Adventor, sans-serif; font-size: 9.9pt; line-height: 1.5; color: var(--tinta); }
+body { margin: 0; }
+b, strong { font-weight: bold; color: #111; }
+em { font-style: italic; }
+code { font-family: Adventor, sans-serif; font-weight: bold; letter-spacing: 0.04em; }
+
+.salto { break-after: page; }
+
+/* ---------- tapa ---------- */
+.tapa { page: tapa; break-after: page; text-align: center; height: 270mm; position: relative; }
+.tapa > p:last-child { position: absolute; bottom: 4mm; left: 0; right: 0; }
+.tapa-cabeza { margin-bottom: 9mm; }
+img.tapa-segui { width: 40mm; margin: 0 0 3mm; }
+.tapa-titulo { font-family: Raleway, sans-serif; font-weight: 900; color: var(--violeta);
+               font-size: 64pt; line-height: 1; letter-spacing: -0.01em; margin: 0; }
+.tapa-sub { font-size: 30pt; line-height: 1; margin: 2mm 0 6mm; color: #111; letter-spacing: 0.01em; }
+.tapa p:has(img) { margin: 0; }
+img.tapa-ilus { width: 100%; }
+.tapa-texto { text-align: left; font-size: 11.2pt; line-height: 1.5; margin: 6mm 4mm 7mm; }
+img.tapa-logo { width: 52mm; }
+
+/* ---------- recuadros ---------- */
+.caja { border: 3.6pt solid var(--violeta); padding: 1pt 15pt 9pt; margin: 9mm 0 7mm;
+        break-inside: avoid; }
+.caja h2 { display: table; margin: -0.95em auto 8pt; padding: 0 7pt; background: white;
+           color: var(--violeta); font-weight: bold; font-size: 14.5pt; line-height: 1.2;
+           text-align: center; letter-spacing: 0.01em; }
+.caja p { margin: 0 0 7pt; }
+.caja ol { padding-left: 1.6em; margin: 4pt 0; }
+.caja li { margin: 0 0 5pt; padding-left: 0.2em; }
+
+/* tablas al estilo de "Times to Beat": raya fina bajo el encabezado, sin grilla */
+table { border-collapse: collapse; width: 100%; margin: 4pt 0 9pt; }
+th { font-weight: normal; text-align: left; border-bottom: 0.8pt solid #333; padding: 2pt 6pt 3pt; }
+td { padding: 2.5pt 6pt; vertical-align: middle; }
+td:first-child, th:first-child { padding-left: 0; }
+
+img.icono { float: left; height: 24pt; margin: 2pt 9pt 2pt 0; image-rendering: pixelated; }
+.caja p:has(img.icono) { min-height: 28pt; }
+img.ancho { width: 100%; image-rendering: pixelated; margin: 3pt 0; }
+/* capturas: en un "televisor" de esquinas redondeadas, como el diagrama de Grand Prix */
+img.pantalla, img.pantalla-chica { display: block; margin: 4pt auto 9pt; border: 7pt solid #111;
+  border-radius: 13pt; image-rendering: pixelated; }
+img.pantalla { width: 54%; }
+img.pantalla-chica { width: 40%; }
+img.auto { height: 22pt; image-rendering: pixelated; }
+img.medalla { height: 20pt; image-rendering: pixelated; }
+.autos td:first-child, .medallas td:first-child { width: 50pt; text-align: center; }
+.autos th:nth-child(n+3), .autos td:nth-child(n+3) { text-align: center; }
+
+.pendiente { border-style: dashed; color: #777; }
+.pendiente h2 { color: #888; }
+
+/* ---------- el recorte del diario ---------- */
+.diario { background: #efe9d8; border: 0.6pt solid #b9ad8c; padding: 8mm 9mm 7mm;
+          margin: 4mm 6mm; transform: rotate(-1.3deg); font-family: Termes, serif; color: #1d1b19;
+          font-size: 10.6pt; line-height: 1.38; }
+.diario p { margin: 0 0 6pt; }
+.diario-cabecera { font-family: Termes, serif; font-weight: bold; font-size: 23pt; text-align: center;
+  letter-spacing: 0.05em; border-top: 2.4pt solid #1d1b19; border-bottom: 0.8pt solid #1d1b19;
+  padding: 2pt 0 0; margin-bottom: 1pt !important; line-height: 1.15; }
+.diario-fecha { text-align: center; font-style: italic; font-size: 9pt; border-bottom: 2.4pt solid #1d1b19;
+  padding-bottom: 2pt; }
+.diario-titular { font-family: HerosCn, sans-serif; font-weight: bold; font-size: 47pt; line-height: 1.02;
+  text-align: center; margin: 9pt 0 4pt !important; letter-spacing: -0.01em; }
+.diario-bajada { font-style: italic; font-size: 14pt; text-align: center; margin-bottom: 9pt !important; }
+img.diario-foto { width: 100%; border: 0.8pt solid #1d1b19; }
+.diario-epigrafe { font-size: 8.8pt; font-style: italic; border-bottom: 0.8pt solid #1d1b19;
+  padding-bottom: 5pt; }
+.diario-columnas { column-count: 2; column-gap: 7mm; column-rule: 0.6pt solid #8a8068; text-align: justify;
+  hyphens: auto; margin-top: 6pt; }
+.diario-columnas p:first-child::first-letter { font-family: HerosCn, sans-serif; font-weight: bold;
+  font-size: 21pt; line-height: 1; }
+
+/* ---------- páginas de Sebas y de Carlos ---------- */
+img.foto { float: left; width: 58mm; margin: 2pt 11pt 6pt 0; }
+.firma::after { content: ""; display: block; clear: both; }
+.foto-pendiente { float: left; width: 38mm; height: 46mm; margin: 2pt 10pt 6pt 0; border: 0.8pt dashed #999;
+  color: #999; font-style: italic; text-align: center; font-size: 9pt; box-sizing: border-box;
+  padding-top: 20mm; }
+.presentacion { font-style: italic; }
+img.firma-img { clear: both; display: block; height: 19mm; width: auto; margin: 8pt 0 2pt; }
+img.firma-fina { height: 23mm; }   /* la de Carlos, de lapicera fina, más grande */
+.firma-pendiente { clear: both; width: 55mm; height: 15mm; border-bottom: 0.8pt dashed #999; color: #999;
+  font-style: italic; font-size: 9pt; margin: 6pt 0 2pt; }
+
+/* ---------- contratapa ---------- */
+.contratapa { text-align: center; padding-top: 115mm; }
+.creditos { font-size: 11pt; line-height: 1.6; margin: 0 0 6mm; }
+img.contratapa-logo { width: 54mm; margin: 4mm 0 6mm; }
+.contratapa-legal { font-size: 7.5pt; color: #444; margin: 0 0 26mm; }
+.contratapa-pie { display: flex; justify-content: space-between; font-size: 7.5pt; color: #444; }
+
+/* captura chica a la derecha, con el texto alrededor */
+img.pantalla-derecha { float: right; width: 34%; margin: 2pt 0 6pt 10pt; border: 6pt solid #111;
+  border-radius: 11pt; image-rendering: pixelated; }
+
+/* el título del diario en español es más largo */
+html:lang(es) .diario-cabecera { font-size: 16.5pt; letter-spacing: 0.03em; }
+
+/* captura chica a la izquierda (la segunda del salón de la fama) */
+img.pantalla-izquierda { float: left; width: 34%; margin: 2pt 10pt 6pt 0; border: 6pt solid #111;
+  border-radius: 11pt; image-rendering: pixelated; }
+.caja::after { content: ""; display: block; clear: both; }
+.version { font-size: 9pt; font-weight: bold; color: var(--violeta); margin: 0 0 3mm; }
+
+/* Seong Je Pack: título más corto en la tapa, subtítulo de cada juego y la tabla de los discos */
+.tapa-titulo { font-size: 58pt; }
+.tapa-sub { font-size: 20pt; margin-top: 4mm; }
+.caja > p:first-of-type em, .caja h2 + p em { color: #444; }
+.caja table code { font-size: 8.6pt; }
+.caja td { font-size: 9.2pt; }

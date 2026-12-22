@@ -1,0 +1,52 @@
+CMD-OS (Command-OS)
+VDC: 80 columns, 16 KB VRAM. CPU: 2 MHz.
+A: IEC 8.
+B: not found.
+C: not found.
+D: not found.
+REU detected: 16 MB.
+Type HELP or press HELP key for help.
+CMD-OS A:> ver
+CMD-OS 1.5.0
+Host: Commodore 128
+CPU: MOS 8502 @ 2 MHz
+Video: VDC 80 col. / 16 KiB VRAM
+Active drive: A:
+CMD-OS A:> dir
+Blocks      KiB  Type  Name
+  12    (2.98)  PRG  "boot"
+  80   (19.84)  PRG  "kernel"
+  64   (15.88)  PRG  "shell"
+   2    (0.50)  PRG  "ramprobe"
+   3    (0.74)  PRG  "hello.cmd"
+  17    (4.22)  PRG  "mem.cmd"
+  33    (8.19)  PRG  "chkdsk.cmd"
+  15    (3.72)  PRG  "copy.cmd"
+  25    (6.20)  PRG  "help.cmd"
+  54   (13.39)  PRG  "edit.cmd"
+ 105   (26.04)  PRG  "compose.cmd"
+  85   (21.08)  PRG  "basic.cmd"
+  21    (5.21)  PRG  "basrun.cmd"
+   5    (1.24)  SEQ  "circuit.bas"
+   6    (1.49)  SEQ  "sky-arc.bas"
+  40    (9.92)  PRG  "play.cmd"
+608 blocks used (150.81 KiB)
+719 blocks free (178.35 KiB)
+CMD-OS A:> format m:
+Format M:? This erases files and sessions. (Y/N)
+M: formatted and mounted.
+CMD-OS A:> copy *.bas m:
+circuit.bas  Copied.
+sky-arc.bas  Copied.
+CMD-OS A:> m:
+Active drive: M: (Expanded Memory)
+CMD-OS M:> dir
+3 KiB used, 16309 KiB free
+CMD-OS M:> a:basic circuit.bas
+CMD-OS M:> play oda
+PLAY - SID / Karaoke (mono)
+Esc or STOP: stop playback
+CMD-OS M:> run list.bat
+Program listing
+Press any key to continue.
+CMD-OS M:> exit

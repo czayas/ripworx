@@ -1,0 +1,189 @@
+/* Guía del usuario de RUSH 64: hoja de estilo (WeasyPrint).
+   Homenaje al diseño de la "Commodore 64 User's Guide" (1982): página de 15,9 × 23,5 cm, letra
+   geométrica (Jost, libre, en lugar de la Futura), títulos azules en mayúsculas, aperturas de
+   capítulo con el número grande y teclas en recuadros negros. */
+
+@font-face { font-family: Jost; font-weight: 400; src: url(fuentes/jost-latin-400-normal.woff2); }
+@font-face { font-family: Jost; font-weight: 400; font-style: italic; src: url(fuentes/jost-latin-400-italic.woff2); }
+@font-face { font-family: Jost; font-weight: 500; src: url(fuentes/jost-latin-500-normal.woff2); }
+@font-face { font-family: Jost; font-weight: 600; src: url(fuentes/jost-latin-600-normal.woff2); }
+@font-face { font-family: Jost; font-weight: 700; src: url(fuentes/jost-latin-700-normal.woff2); }
+@font-face { font-family: JBMono; font-weight: 400; src: url(fuentes/jetbrains-mono-latin-400-normal.woff2); }
+@font-face { font-family: JBMono; font-weight: 700; src: url(fuentes/jetbrains-mono-latin-700-normal.woff2); }
+@font-face { font-family: Schola; src: url(fuentes/texgyreschola-regular.otf); }
+
+:root {
+  --azul: #2b67b4;        /* los títulos */
+  --azul-osc: #14204f;
+  --gris-c64: #adadad;    /* las letras de RUSH (gris claro de la C64) */
+}
+
+@page {
+  size: 159mm 235mm;
+  margin: 16mm 14mm 17mm 14mm;
+  @bottom-center { content: counter(page); font: 400 7.5pt Jost, "DejaVu Sans"; color: #000; padding-top: 4mm; }
+}
+@page frontal { @bottom-center { content: counter(page, lower-roman); font: 400 7.5pt Jost, "DejaVu Sans"; padding-top: 4mm; } }
+@page apertura { @bottom-center { content: counter(page); font: 400 7.5pt Jost, "DejaVu Sans"; padding-top: 4mm; } }
+@page vacia { @bottom-center { content: none; } }
+@page tapa { margin: 0; @bottom-center { content: none; } }
+
+html { font-family: Jost, "DejaVu Sans"; font-size: 8.6pt; line-height: 1.38; color: #111; }
+body { margin: 0; }
+p { margin: 0 0 0.75em; text-align: justify; hyphens: auto; }
+strong { font-weight: 600; }
+a { color: inherit; text-decoration: none; }
+
+/* ---- títulos, como los de la guía original */
+h1, h2, h3, h4 { font-weight: 700; text-transform: uppercase; break-after: avoid; hyphens: none; }
+h2 { color: var(--azul); font-size: 10.2pt; line-height: 1.2; margin: 1.5em 0 0.7em; letter-spacing: 0.02em; }
+h3 { font-size: 8.3pt; margin: 1.3em 0 0.6em; letter-spacing: 0.03em; }
+h4 { font-size: 8pt; text-transform: none; margin: 1em 0 0.4em; }
+section.capitulo > h2:first-of-type, .cuerpo > h2:first-child { margin-top: 0; }
+
+/* ---- listas numeradas al estilo del original (número a la izquierda, texto con sangría) */
+ol, ul { margin: 0 0 0.9em; padding-left: 2.6em; }
+li { margin-bottom: 0.25em; text-align: justify; }
+li p { margin-bottom: 0.3em; }
+
+/* ---- teclas: recuadro negro con letras blancas, como CTRL o SPACE BAR en el original */
+kbd {
+  font: 600 6.6pt Jost, "DejaVu Sans"; letter-spacing: 0.04em; text-transform: uppercase;
+  background: #000; color: #fff; padding: 0.2pt 2.4pt 0.6pt; border-radius: 1pt;
+  white-space: nowrap;
+}
+
+/* ---- código en línea y pantallas de RUSH (fondo negro, letras gris claro) */
+code { font: 400 7.6pt JBMono, "DejaVu Sans Mono"; background: #ececec; padding: 0 1.6pt; border-radius: 1pt; }
+pre {
+  font: 400 7.6pt/1.45 JBMono, "DejaVu Sans Mono"; background: #000; color: var(--gris-c64);
+  padding: 7pt 10pt; margin: 0.4em 0 1em; border-radius: 2.5pt; white-space: pre-wrap;
+  break-inside: avoid; border: 3pt solid #000; box-shadow: 0 0 0 0.6pt #888;
+}
+pre code { font: inherit; background: none; padding: 0; color: inherit; }
+
+/* ---- tablas */
+table { width: 100%; border-collapse: collapse; margin: 0.4em 0 1.1em; font-size: 8pt; break-inside: auto; }
+tr { break-inside: avoid; }
+thead th { text-align: left; font-weight: 700; text-transform: uppercase; font-size: 7.2pt;
+           letter-spacing: 0.04em; color: #fff; background: var(--azul); padding: 3pt 5pt; }
+td { padding: 2.6pt 5pt; vertical-align: top; border-bottom: 0.5pt solid #c9d5e8; }
+tbody tr:nth-child(even) td { background: #f1f5fb; }
+td code { font-size: 7.2pt; }
+thead th code { color: #000; }
+/* apéndice B: el tipo de cada comando con su ícono (chip, disquete, eslabón) */
+img.tipo { width: 9pt; height: 9pt; vertical-align: -1.6pt; margin-right: 3pt; }
+td.tipo { white-space: nowrap; }
+table.comandos { table-layout: fixed; }
+table.comandos th:nth-child(1) { width: 37%; }
+table.comandos th:nth-child(2) { width: 45%; }
+table.comandos th:nth-child(3) { width: 18%; }
+span.tipo { white-space: nowrap; }   /* el código de las cabeceras, en negro (pedido de Carlos) */
+
+/* ---- capturas de pantalla, con un globo opcional (como "CURSOR SIGNALS..." del original) */
+figure.pantalla { margin: 0.8em auto 1.2em; text-align: center; break-inside: avoid; position: relative; width: 62%; }
+figure.pantalla img { width: 100%; image-rendering: pixelated; border-radius: 3pt;
+                      box-shadow: 0 0 0 0.6pt #888; }
+figure.pantalla figcaption { font-size: 7.2pt; font-style: italic; color: #444; margin-top: 3pt; }
+/* todo en amarillo, en todas las guías (pedido de Carlos, 2/12/2026) */
+.globo {
+  position: absolute; left: 4%; top: 34%; width: 40%;
+  background: #f7d038; color: #14204f; padding: 4pt 5pt;
+  font: 600 6.2pt/1.25 Jost, "DejaVu Sans"; text-transform: uppercase; text-align: center;
+}
+.globo::before {   /* la colita del globo, hacia lo señalado (--cola: dónde, desde la izquierda) */
+  content: ""; position: absolute; left: var(--cola, 12pt); top: -9pt; width: 0; height: 0;
+  border-left: 5pt solid transparent; border-right: 5pt solid transparent; border-bottom: 9pt solid #f7d038;
+}
+.globo.abajo::before {   /* globo-cola="abajo": el globo arriba, la colita hacia abajo */
+  top: auto; bottom: -9pt; border-bottom: none; border-top: 9pt solid #f7d038;
+}
+
+/* ---- notas, como el "NOTE:" del original */
+div.nota { border-top: 1.2pt solid var(--azul); border-bottom: 1.2pt solid var(--azul);
+           padding: 5pt 0 3pt; margin: 0.6em 0 1.1em; font-size: 8pt; break-inside: avoid; }
+div.nota::before { content: "NOTA:"; display: block; font-weight: 700; color: var(--azul); margin-bottom: 2pt; }
+html[lang=en] div.nota::before { content: "NOTE:"; }
+div.nota p:last-child { margin-bottom: 0; }
+
+/* ---- primeras páginas */
+.frontal { page: frontal; }
+.portadilla { break-after: page; height: 190mm; display: flex; flex-direction: column; justify-content: center; text-align: center; }
+.portadilla .t1 { font: 700 19pt/1.15 Jost, "DejaVu Sans"; text-transform: uppercase; letter-spacing: 0.02em; }
+.portadilla .t1 img { height: 0.95em; vertical-align: -0.12em; margin-left: 0.15em; }
+.edicion { break-after: page; height: 198mm; display: flex; flex-direction: column; justify-content: flex-end;
+           text-align: center; font: 600 8pt/1.5 Jost, "DejaVu Sans"; text-transform: uppercase; letter-spacing: 0.03em; }
+.edicion p { text-align: center; margin: 0; }
+.edicion .legal { font: 400 6.6pt/1.4 Jost, "DejaVu Sans"; text-transform: none; letter-spacing: 0; margin-top: 10mm; color: #333; }
+.edicion .legal p { text-align: center; margin-bottom: 0.5em; }
+
+/* ---- índice general, como el TABLE OF CONTENTS del original */
+nav.indice { break-before: page; break-after: page; }
+nav.indice h2 { margin-top: 0; margin-bottom: 1.2em; }
+nav.indice ol { list-style: none; padding: 0; margin: 0; }
+nav.indice li { margin: 0; text-align: left; }
+nav.indice li.n1 { font: 700 8.2pt Jost, "DejaVu Sans"; text-transform: uppercase; margin-top: 0.9em; padding-bottom: 2pt; }
+nav.indice li.n1:first-child { margin-top: 0; }
+nav.indice li.n2 { font: 400 6.6pt Jost, "DejaVu Sans"; text-transform: uppercase; padding: 2.4pt 0 2.4pt 9pt; }
+nav.indice li a { display: flex; color: inherit; }
+nav.indice li .txt { flex: 0 1 auto; }
+nav.indice li .pts { flex: 1 1 auto; border-bottom: 0.7pt dotted #777; margin: 0 3pt 2pt; }
+nav.indice li .pag { flex: 0 0 auto; }
+
+.introduccion { break-before: page; }
+
+/* ---- aperturas de capítulo: CAPÍTULO + número grande, título, lista de temas */
+section.capitulo { break-before: page; }
+.apertura { page: apertura; break-after: page; height: 198mm; position: relative; }
+.apertura .cap { position: absolute; top: 30mm; right: 2mm; margin: 0; text-align: right;
+                 color: var(--azul); font: 700 17pt/1 Jost, "DejaVu Sans"; text-transform: uppercase; letter-spacing: 0.02em; }
+.apertura .cap .num { font-size: 66pt; line-height: 0.8; margin-left: 3pt; vertical-align: baseline; }
+.apertura h1 { position: absolute; top: 56mm; right: 2mm; margin: 0; text-align: right;
+               font: 700 15pt/1.15 Jost, "DejaVu Sans"; color: #000; max-width: 100mm; }
+.apertura ul { position: absolute; top: 80mm; left: 33mm; right: 6mm; margin: 0; padding: 0;
+               list-style: none; font: 700 8.6pt/1.3 Jost, "DejaVu Sans"; }
+.apertura ul li { position: relative; padding-left: 14mm; margin-bottom: 4pt; text-align: left; }
+.apertura ul li::before { content: ""; position: absolute; left: 0; top: 2.6pt; width: 5pt; height: 5pt;
+                          border-radius: 50%; background: #000; }
+
+/* ---- la tapa y la contratapa: dibujo de fondo (tools/guia_tapa.py) y textos encima */
+.tapa { page: tapa; width: 159mm; height: 235mm; position: relative; overflow: hidden; break-after: page; }
+.tapa > img.fondo { position: absolute; left: 0; top: 0; width: 159mm; height: 235mm; }
+.tapa .logo { position: absolute; top: 14mm; left: 15.5mm; width: 128mm; }
+.tapa .titulo { position: absolute; top: 41.9mm; left: 0; right: 0; text-align: center; white-space: nowrap;
+                font: 700 19pt/1 Jost, "DejaVu Sans"; color: #fff; text-transform: uppercase; letter-spacing: 0.06em; }
+.tapa .subtitulo { position: absolute; top: 51.9mm; left: 0; right: 0; text-align: center; white-space: nowrap;
+                   font: 500 12pt/1 Jost, "DejaVu Sans"; color: #c9d8f5; text-transform: uppercase; letter-spacing: 0.2em; }
+.tapa .monitor { position: absolute; left: 40mm; top: 110mm; width: 116mm; }
+.tapa .marca { position: absolute; right: 12mm; bottom: 9mm; text-align: center; color: var(--azul-osc); }
+.tapa .marca img { width: 44mm; display: block; margin: 0 auto 1.5mm; }
+.tapa .marca .sub { font: 400 6.4pt/1.3 Jost, "DejaVu Sans"; letter-spacing: 0.18em; text-transform: uppercase; margin-top: 1pt; }
+.tapa .version { position: absolute; left: 12mm; bottom: 10mm; font: 500 6.6pt Jost, "DejaVu Sans"; letter-spacing: 0.14em;
+                 text-transform: uppercase; color: var(--azul-osc); }
+
+.contratapa .texto { position: absolute; top: 20mm; left: 15mm; right: 15mm; color: #fff; }
+.contratapa h2 { color: #fff; font: 700 12.5pt/1.25 Jost, "DejaVu Sans"; margin: 0 0 6mm; letter-spacing: 0.02em; }
+.contratapa hr { border: 0; border-top: 1.4pt solid #7fa6e6; margin: 0 0 6mm; width: 100%; }
+.contratapa p { font: 400 8.4pt/1.45 Jost, "DejaVu Sans"; text-align: justify; margin: 0 0 3.5mm; color: #eef3ff; }
+.contratapa p strong { color: #fff; font-weight: 700; }
+.contratapa .pie { position: absolute; left: 15mm; bottom: 11mm; color: var(--azul-osc); text-align: left; }
+.contratapa .pie img { width: 36mm; display: block; margin-bottom: 1.6mm; }
+.contratapa .pie .web { font: 600 8pt Jost, "DejaVu Sans"; letter-spacing: 0.06em; }
+.contratapa .pie .rev { font: 400 6pt Jost, "DejaVu Sans"; letter-spacing: 0.04em; color: #556; margin-top: 1mm; }
+
+
+.contratapa p { hyphens: none; }
+
+/* ---- PRUÉBALO: ejercicios guiados, para aprender haciendo */
+div.pruebalo { background: #eaf1fb; border-left: 3pt solid var(--azul); padding: 6pt 9pt 4pt;
+               margin: 0.6em 0 1.1em; break-inside: avoid; }
+div.pruebalo::before { content: "PRUÉBALO"; display: block; font: 700 7.6pt Jost, "DejaVu Sans"; letter-spacing: 0.08em;
+                       color: var(--azul); margin-bottom: 3pt; }
+html[lang=en] div.pruebalo::before { content: "TRY IT"; }
+div.pruebalo pre { margin: 0.3em 0 0.6em; }
+div.pruebalo p:last-child { margin-bottom: 0.3em; }
+h2 + p, h3 + p { break-after: avoid; }
+
+/* ---- muestras de color (apéndice E) */
+span.muestra { display: inline-block; width: 22mm; height: 3.2mm; vertical-align: middle;
+               box-shadow: 0 0 0 0.5pt #888; }
