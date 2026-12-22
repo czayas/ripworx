@@ -36,8 +36,7 @@ TEXTOS = {
     'es': dict(guia.TEXTOS['es'], producto='CMD-OS', titulo='Guía del usuario', portadilla='Guía del usuario',
                subtitulo='Para la Commodore 128', archivo='cmdos-user-guide-es-{v}.pdf',
                edicion=['Primera edición – 2026', 'Para CMD-OS versión {v}', 'Esta revisión: {r}'],
-               homenaje='Con diseño en homenaje a la <i>Commodore 128 System Guide</i>, publicada por '
-                        'Commodore Business Machines en 1985.',
+               homenaje='',     # sin homenaje (pedido de Carlos, 22/12/2026)
                legal=['CMD-OS © 2026 Oscar Flor («Crazy Retro Boy»), con licencia MIT.',
                       'Esta guía © 2026 RIPworx. Licencia Creative Commons BY-NC-ND 4.0: puedes '
                       'compartirla tal cual, sin fines comerciales y nombrando a los autores.',
@@ -46,8 +45,7 @@ TEXTOS = {
     'en': dict(guia.TEXTOS['en'], producto='CMD-OS', titulo='User’s Guide', portadilla='User’s Guide',
                subtitulo='For the Commodore 128', archivo='cmdos-user-guide-en-{v}.pdf',
                edicion=['First edition – 2026', 'For CMD-OS version {v}', 'This revision: {r}'],
-               homenaje='Designed as a tribute to the <i>Commodore 128 System Guide</i>, published by '
-                        'Commodore Business Machines in 1985.',
+               homenaje='',
                legal=['CMD-OS © 2026 Oscar Flor (“Crazy Retro Boy”), MIT licence.',
                       'This guide © 2026 RIPworx. Licensed under Creative Commons BY-NC-ND 4.0: you '
                       'may share it as is, non-commercially, crediting the authors.',
@@ -62,7 +60,7 @@ CSS = ('.tapa .chips { position: absolute; top: 59.5mm; left: 0; right: 0; text-
        'code, pre, kbd { font-variant-ligatures: none; font-feature-settings: "calt" 0, "liga" 0; } '
        # las capturas del VDC son anchas (80 columnas): casi todo el ancho de la caja de texto
        'figure.pantalla { width: 96%; } '
-       '.tapa .logo { width: 56mm; }')
+       '.tapa .logo { width: 56mm; left: calc(50% - 28mm); }')
 
 
 def txt(x, y, t, tam=8, col=AO, peso=400, anchor='start'):
@@ -103,6 +101,11 @@ def logo_svg():
     return '\n'.join(s)
 
 
+def pared(lang):
+    """los renglones de la sesión, cortados a 40 caracteres (si no, invaden la columna de al lado)"""
+    return [l[:40] for l in open(os.path.join(DOCS, f'pared-{lang}.txt')).read().splitlines()]
+
+
 def cano(d):
     return [f'<path d="{d}" fill="none" stroke="{AO}" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>',
             f'<path d="{d}" fill="none" stroke="#c8d6f0" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>',
@@ -116,8 +119,8 @@ def unidad(x, y, letra, nombre, memoria=False):
     s = [f'<rect x="{x + 3}" y="{y + 4}" width="{w}" height="{h}" rx="3" fill="#050a20" fill-opacity="0.45"/>',
          f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3" fill="#e9e4d4" stroke="{AO}" stroke-width="2"/>']
     if memoria:
-        s += [f'<rect x="{x + 30}" y="{y + 8}" width="{w - 38}" height="{h - 16}" fill="#3a3a44"/>']
-        s += [f'<rect x="{x + 34 + i * 9}" y="{y + 11}" width="6" height="{h - 22}" fill="#c9b458"/>' for i in range(8)]
+        s += [f'<rect x="{x + 30}" y="{y + 4}" width="{w - 38}" height="12" fill="#3a3a44"/>']
+        s += [f'<rect x="{x + 34 + i * 9}" y="{y + 7}" width="6" height="6" fill="#c9b458"/>' for i in range(8)]
     else:
         s += [f'<rect x="{x + 30}" y="{y + 12}" width="{w - 40}" height="5" rx="1.5" fill="#3a3a44"/>',
               f'<rect x="{x + 56}" y="{y + 9}" width="12" height="3" fill="#3a3a44"/>',
@@ -135,7 +138,7 @@ def frente(lang):
          '<stop offset="0" stop-color="#14204f"/><stop offset="0.55" stop-color="#213a8a"/>'
          '<stop offset="1" stop-color="#2d58b8"/></linearGradient></defs>',
          f'<rect width="{W}" height="{H}" fill="#ffffff"/>', f'<rect width="{W}" height="470" fill="url(#g)"/>']
-    s += gt.pared(open(os.path.join(DOCS, f'pared-{lang}.txt')).read().splitlines(), 168, 470 - 168)
+    s += gt.pared(pared(lang), 168, 470 - 168)
     unidades = [('A:', '1571 · IEC 8'), ('B:', '1571 · IEC 9'), ('C:', 'IEC 10'), ('D:', 'IEC 11'),
                 ('M:', 'REU · GEORAM')]
     ys = [206 + i * 40 for i in range(5)]
@@ -216,7 +219,7 @@ def main():
     for lang in (sys.argv[1:] or ['es', 'en']):
         open(os.path.join(SALIDA, f'frente-{lang}.svg'), 'w').write(frente(lang))
         dorso = gt.fondo  # la contratapa: el degradé y la pared, como las de RUSH, con la de CMD-OS
-        gt.lineas_pared = lambda l: open(os.path.join(DOCS, f'pared-{l}.txt')).read().splitlines()
+        gt.lineas_pared = pared
         open(os.path.join(SALIDA, f'dorso-{lang}.svg'), 'w').write(dorso(True, lang))
         monitor(lang, SALIDA)
         t = TEXTOS[lang]

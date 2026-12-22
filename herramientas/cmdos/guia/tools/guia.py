@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 (Copia de tools/guia.py de czayas/rush, commit 58796bd, para la guía de CMD-OS: el único cambio es
-que la portadilla nombra el producto de la guía, t['producto'], en lugar de "RUSH 64".)
+que la portadilla nombra el producto de la guía, t['producto'], en lugar de "RUSH 64", y que la
+página de la edición se saltea el homenaje si viene vacío.)
 
 guia.py — arma la Guía del usuario de RUSH 64 en PDF (homenaje a la "Commodore 64 User's Guide"):
 
@@ -355,7 +356,7 @@ def armar(lang, g=None):
     portadilla = (f'<div class="portadilla frontal"><div class="t1">{t.get("producto", "RUSH 64")} &nbsp;<br>'
                   f'{t["portadilla"]}</div></div>')
     ed = '<br>'.join(e.format(v=VERSION, r=rev) for e in t['edicion'])
-    legal = ''.join(f'<p>{x}</p>' for x in [t['homenaje']] + t['legal'])
+    legal = ''.join(f'<p>{x}</p>' for x in [t['homenaje']] + t['legal'] if x)
     edicion = f'<div class="edicion frontal"><p>{ed}</p><div class="legal">{legal}</div></div>'
 
     def nav(pags_frontal):
