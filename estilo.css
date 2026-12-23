@@ -358,3 +358,14 @@ body.co .titulo-juego { color: #70ffff; }
 body.co .tapa-img { width: min(768px, 100%); margin: 8px auto 0; image-rendering: pixelated; border-radius: 6px; }
 body.co img.pantalla { width: 100%; image-rendering: pixelated; border-radius: 6px; background: #000; }
 .juego.co .tapa-mini img.pantalla-mini { background: #000; image-rendering: pixelated; }
+
+/* BASED (bd): el azul lila de su barra, sobre negro */
+body.bd { --caja: #000; --violeta: #3a46b0; }
+body.bd .boton.lleno { background: #8898ff; color: #10164a; }
+body.bd .titulo-juego { color: #8898ff; }
+.juego.bd { --caja: #000; border-color: #3a46b0; }
+.juego.bd .juego-titulo { color: #8898ff; }
+.noticia.bd { --color-producto: #3a46b0; }
+body.bd .tapa-img { width: min(768px, 100%); margin: 8px auto 0; image-rendering: pixelated; border-radius: 6px; }
+body.bd img.pantalla { width: 100%; image-rendering: pixelated; border-radius: 6px; background: #000; }
+.juego.bd .tapa-mini img { background: #000; image-rendering: pixelated; }
