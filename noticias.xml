@@ -6,7 +6,14 @@
   <atom:link href="https://ripworx.dev/noticias.xml" rel="self" type="application/rss+xml"/>
   <description>Software para computadoras retro. Hecho en Asunción, Paraguay.</description>
   <language>es</language>
-  <lastBuildDate>Tue, 22 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 12:00:00 -0300</lastBuildDate>
+  <item>
+    <title>BASED 1.5.0: paso a paso.</title>
+    <link>https://ripworx.dev/based/</link>
+    <guid isPermaLink="false">2026-12-24-bd-based150stepbystep</guid>
+    <pubDate>Thu, 24 Dec 2026 12:00:00 -0300</pubDate>
+    <description>Mira cada línea de tu programa mientras corre, recorre el historial, ve todas las variables y detente en una parada o cuando cambia una variable vigilada. Y un formateador que ordena los espacios y la sangría de los FOR. Guía del usuario de 50 páginas, en español y en inglés.</description>
+  </item>
   <item>
     <title>BASED 1.2.0: el editor de BASIC V2 para la Commodore 64.</title>
     <link>https://ripworx.dev/based/</link>

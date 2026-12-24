@@ -1,6 +1,9 @@
 {
   "_LEEME": "Las novedades del sitio, de la más nueva a la más vieja. Después de cambiar este archivo: python3 herramientas/noticias.py (escribe la sección del inicio, noticias/index.html, noticias.xml y news.xml). producto: pr (Pothole Rush), jj (Jumping Jim), cc (Creepin' Crates), ru (RUSH), sj (Seong Je Pack), co (CMD-OS), bd (BASED), dm (Demos) o rw (RIPworx). enlace: a dónde lleva la noticia, relativo a la raíz del sitio.",
   "noticias": [
+    {"fecha": "2026-12-24", "producto": "bd", "enlace": "based/",
+     "es": {"titulo": "BASED 1.5.0: paso a paso.", "texto": "Mira cada línea de tu programa mientras corre, recorre el historial, ve todas las variables y detente en una parada o cuando cambia una variable vigilada. Y un formateador que ordena los espacios y la sangría de los FOR. Guía del usuario de 50 páginas, en español y en inglés."},
+     "en": {"titulo": "BASED 1.5.0: step by step.", "texto": "Watch every line of your program as it runs, go back through the history, see all the variables, and stop at a breakpoint or when a watched variable changes. Plus a formatter that tidies the spacing and indents FOR loops. 50-page User's Guide, in English and in Spanish."}},
     {"fecha": "2026-12-22", "producto": "bd", "enlace": "based/",
      "es": {"titulo": "BASED 1.2.0: el editor de BASIC V2 para la Commodore 64.", "texto": "Escribes como en la C64, y F5 corre el programa y te devuelve al mismo lugar. Con sintaxis colorida, menús, renumerar, deshacer, pistas, revisar programa, un wedge, y 80 columnas en una C128 en modo 64. Con una Guía del usuario de 45 páginas, en español y en inglés."},
      "en": {"titulo": "BASED 1.2.0: the BASIC V2 editor for the Commodore 64.", "texto": "Type as on the C64, and F5 runs your program and brings you back to the same spot. With syntax colouring, menus, renumber, undo, hints, program check, a wedge, and 80 columns on a C128 in 64 mode. With a 45-page User's Guide, in English and in Spanish."}},
