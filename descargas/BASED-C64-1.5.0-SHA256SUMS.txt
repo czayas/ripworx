@@ -1,0 +1,3 @@
+d71787a4e8155be9d2312181dc0803dddf273b316dee556ca6fb00f5a9ca642e  BASED-C64-1.5.0.zip
+c9e5b74c63032ef27cded6a7cfb003af24684b60c4fc72652306e62cf6b2ea54  based-user-guide-es-1.5.0.pdf
+43538de3f8f356603d1f425c5d20da7aeef79bbae4cab43911a61ffeff08dfd2  based-user-guide-en-1.5.0.pdf

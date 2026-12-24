@@ -6,7 +6,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BASED, the BASIC V2 editor for the Commodore 64 · RIPworx</title>
-<meta name="description" content="BASED by Carlos Zayas: a modern BASIC V2 editor for the Commodore 64 on an EasyFlash cartridge. F5 runs your program and brings you back to the same spot. Syntax colouring, menus, renumber, undo, 80 columns on a C128 in 64 mode. Free download.">
+<meta name="description" content="BASED by Carlos Zayas: a modern BASIC V2 editor for the Commodore 64 on an EasyFlash cartridge. F5 runs your program and brings you back to the same spot. Syntax colouring, menus, renumber, undo, a formatter, step-by-step tracing with variables and breakpoints, 80 columns on a C128 in 64 mode. Free download.">
 <meta property="og:title" content="BASED, the BASIC V2 editor for the Commodore 64">
 <meta property="og:description" content="BASED by Carlos Zayas: a modern BASIC V2 editor for the Commodore 64 on an EasyFlash cartridge. F5 runs your program and brings you back to the same spot. Free download.">
 <link rel="icon" href="../img/icono-rw.png">
@@ -20,7 +20,7 @@
   <a class="volver" href="../#herramientas">&larr; RIPworx</a>
   <button class="idioma" type="button"><span lang="en">Español</span><span lang="es">English</span></button>
   <h1 class="titulo-juego">BASED</h1>
-  <p class="subtitulo"><span lang="en">the BASIC V2 editor for the Commodore 64 · by Carlos Zayas · version 1.2.0</span><span lang="es">el editor de BASIC V2 para la Commodore 64 · de Carlos Zayas · versión 1.2.0</span></p>
+  <p class="subtitulo"><span lang="en">the BASIC V2 editor for the Commodore 64 · by Carlos Zayas · version 1.5.0</span><span lang="es">el editor de BASIC V2 para la Commodore 64 · de Carlos Zayas · versión 1.5.0</span></p>
   <img class="tapa-img" src="img/portada.png" width="384" height="272" alt="The BASED title screen">
   <div class="acciones">
     <a class="boton lleno" href="#descargar"><span lang="en">Download for free</span><span lang="es">Descárgalo gratis</span></a>
@@ -47,6 +47,8 @@
     <li>Mark, cut, copy and paste; search and replace; <b>undo and redo</b></li>
     <li>Open, save and <b>merge</b> programs from the disk directory</li>
     <li><b>Hints</b> for the BASIC word under the cursor, and <b>Check program</b>: missing lines, unclosed quotes, misspelled words</li>
+    <li><b>Format program</b>: tidy spacing and indented FOR loops, in one go</li>
+    <li><b>Step-by-step tracing</b>: watch every line as it runs, go back through the history, see <b>all the variables</b>, stop at <b>breakpoints</b> or when a <b>watched variable</b> changes</li>
     <li>A <b>wedge</b> with JiffyDOS syntax when you exit to BASIC</li>
     <li>On a Commodore 128 in 64 mode: <b>80 columns</b> on the VDC at 2 MHz, with the C128’s extra keys</li>
   </ul>
@@ -57,6 +59,8 @@
     <li>Marcar, cortar, copiar y pegar; buscar y reemplazar; <b>deshacer y rehacer</b></li>
     <li>Abrir, guardar y <b>mezclar</b> programas desde el directorio del disco</li>
     <li><b>Pistas</b> de la palabra de BASIC bajo el cursor, y <b>Revisar programa</b>: líneas que faltan, comillas sin cerrar, palabras mal escritas</li>
+    <li><b>Formatear programa</b>: espacios en su lugar y los FOR con sangría, de una vez</li>
+    <li><b>Paso a paso</b>: mira cada línea mientras corre, recorre el historial, ve <b>todas las variables</b>, detente en las <b>paradas</b> o cuando cambia una <b>variable vigilada</b></li>
     <li>Un <b>wedge</b> con la sintaxis de JiffyDOS al salir a BASIC</li>
     <li>En una Commodore 128 en modo 64: <b>80 columnas</b> en el VDC a 2 MHz, con las teclas de más de la C128</li>
   </ul>
@@ -68,6 +72,10 @@
     <figure><img class="pantalla" lang="en" src="img/en-renumerar.png" width="384" height="272" loading="lazy" alt="Renumber"><img class="pantalla" lang="es" src="img/es-renumerar.png" width="384" height="272" loading="lazy" alt="Renumerar"><figcaption><span lang="en">Renumber</span><span lang="es">Renumerar</span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-revisar.png" width="384" height="272" loading="lazy" alt="Check program finds a missing line"><img class="pantalla" lang="es" src="img/es-revisar.png" width="384" height="272" loading="lazy" alt="Revisar programa encuentra una línea que falta"><figcaption><span lang="en">Check program</span><span lang="es">Revisar programa</span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-pista.png" width="384" height="272" loading="lazy" alt="A hint for GOTO"><img class="pantalla" lang="es" src="img/es-pista.png" width="384" height="272" loading="lazy" alt="Una pista de GOTO"><figcaption><span lang="en">Hints</span><span lang="es">Pistas</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-formato2.png" width="384" height="272" loading="lazy" alt="A program after Format program"><img class="pantalla" lang="es" src="img/es-formato2.png" width="384" height="272" loading="lazy" alt="Un programa después de Formatear programa"><figcaption><span lang="en">Format program</span><span lang="es">Formatear programa</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-traza.png" width="384" height="272" loading="lazy" alt="Step-by-step tracing"><img class="pantalla" lang="es" src="img/es-traza.png" width="384" height="272" loading="lazy" alt="Paso a paso"><figcaption><span lang="en">Step by step</span><span lang="es">Paso a paso</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-vigiladas.png" width="384" height="272" loading="lazy" alt="Watched variables while tracing"><img class="pantalla" lang="es" src="img/es-vigiladas.png" width="384" height="272" loading="lazy" alt="Variables vigiladas en el paso a paso"><figcaption><span lang="en">Watched variables</span><span lang="es">Variables vigiladas</span></figcaption></figure>
+    <figure><img class="pantalla" lang="en" src="img/en-traza80.png" width="856" height="576" loading="lazy" alt="Tracing on a C128 with 80 columns"><img class="pantalla" lang="es" src="img/es-traza80.png" width="856" height="576" loading="lazy" alt="Paso a paso en una C128 con 80 columnas"><figcaption><span lang="en">Tracing in 80 columns</span><span lang="es">Paso a paso en 80 columnas</span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-wedge.png" width="384" height="272" loading="lazy" alt="The wedge in BASIC"><img class="pantalla" lang="es" src="img/es-wedge.png" width="384" height="272" loading="lazy" alt="El wedge en BASIC"><figcaption><span lang="en">The wedge</span><span lang="es">El wedge</span></figcaption></figure>
     <figure><img class="pantalla" lang="en" src="img/en-ochenta.png" width="856" height="576" loading="lazy" alt="BASED in 80 columns on a C128"><img class="pantalla" lang="es" src="img/es-ochenta.png" width="856" height="576" loading="lazy" alt="BASED en 80 columnas en una C128"><figcaption><span lang="en">80 columns (C128)</span><span lang="es">80 columnas (C128)</span></figcaption></figure>
   </div>
@@ -75,16 +83,16 @@
 
 <section class="recuadro" id="guias">
   <h2><span lang="en">THE GUIDE</span><span lang="es">LA GUÍA</span></h2>
-  <p lang="en">A 45-page User’s Guide, in English and in Spanish, of the same family as the RUSH 64
-  guides: from your first program to the wedge and the C128.</p>
-  <p lang="es">Una Guía del usuario de 45 páginas, en español y en inglés, de la misma familia que
-  las guías de RUSH 64: de tu primer programa al wedge y la C128.</p>
+  <p lang="en">A 50-page User’s Guide, in English and in Spanish, of the same family as the RUSH 64
+  guides: from your first program to step-by-step tracing, the wedge and the C128.</p>
+  <p lang="es">Una Guía del usuario de 50 páginas, en español y en inglés, de la misma familia que
+  las guías de RUSH 64: de tu primer programa al paso a paso, el wedge y la C128.</p>
   <div class="guias">
     <div class="guia">
       <img lang="en" src="img/guia-en.webp" width="600" height="888" loading="lazy" alt="Cover of the BASED User’s Guide"><img lang="es" src="img/guia-es.webp" width="600" height="888" loading="lazy" alt="Tapa de la Guía del usuario de BASED">
       <h3><span lang="en">User’s Guide</span><span lang="es">Guía del usuario</span></h3>
-      <p class="botones" lang="en"><a class="boton" href="../descargas/based-user-guide-en-1.2.0.pdf">English · 45 pages</a> <a class="boton" href="../descargas/based-user-guide-es-1.2.0.pdf">Spanish · 45 pages</a></p>
-      <p class="botones" lang="es"><a class="boton" href="../descargas/based-user-guide-es-1.2.0.pdf">Español · 45 págs.</a> <a class="boton" href="../descargas/based-user-guide-en-1.2.0.pdf">Inglés · 45 págs.</a></p>
+      <p class="botones" lang="en"><a class="boton" href="../descargas/based-user-guide-en-1.5.0.pdf">English · 50 pages</a> <a class="boton" href="../descargas/based-user-guide-es-1.5.0.pdf">Spanish · 50 pages</a></p>
+      <p class="botones" lang="es"><a class="boton" href="../descargas/based-user-guide-es-1.5.0.pdf">Español · 50 págs.</a> <a class="boton" href="../descargas/based-user-guide-en-1.5.0.pdf">Inglés · 50 págs.</a></p>
     </div>
   </div>
 </section>
@@ -101,8 +109,8 @@
   <h2><span lang="en">DOWNLOAD</span><span lang="es">DESCARGA</span></h2>
   <div class="descarga">
   <div class="zip">
-    <a class="boton" href="../descargas/BASED-C64-1.2.0.zip" download><span lang="en">Download the ZIP</span><span lang="es">Descargar el ZIP</span></a>
-    <p><span lang="en">BASED 1.2.0 for the Commodore 64 · 5.4 MB</span><span lang="es">BASED 1.2.0 para la Commodore 64 · 5,4 MB</span></p>
+    <a class="boton" href="../descargas/BASED-C64-1.5.0.zip" download><span lang="en">Download the ZIP</span><span lang="es">Descargar el ZIP</span></a>
+    <p><span lang="en">BASED 1.5.0 for the Commodore 64 · 5.6 MB</span><span lang="es">BASED 1.5.0 para la Commodore 64 · 5,6 MB</span></p>
   </div>
   <div>
     <h3 lang="en">What's inside</h3><h3 lang="es">Qué trae</h3>
@@ -130,7 +138,7 @@
     <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es">CC BY-NC-ND 4.0</a>.</p>
   </div>
   </div>
-  <p class="sumas"><span lang="en">Checksum: <a href="../descargas/BASED-C64-1.2.0-SHA256SUMS.txt">SHA256SUMS</a></span><span lang="es">Suma de verificación: <a href="../descargas/BASED-C64-1.2.0-SHA256SUMS.txt">SHA256SUMS</a></span></p>
+  <p class="sumas"><span lang="en">Checksum: <a href="../descargas/BASED-C64-1.5.0-SHA256SUMS.txt">SHA256SUMS</a></span><span lang="es">Suma de verificación: <a href="../descargas/BASED-C64-1.5.0-SHA256SUMS.txt">SHA256SUMS</a></span></p>
 </section>
 </main>
 
